@@ -1,0 +1,82 @@
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+Partial Class Form1
+    Inherits System.Windows.Forms.Form
+
+    Public WithEvents MainDisplay As SplitContainer
+    Public WithEvents Taskbar1 As Taskbar
+    Public WithEvents Dashboard1 As Dashboard
+    Public WithEvents WeekTaskbar1 As WeekTaskbar
+
+    Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form1))
+        MainDisplay = New SplitContainer()
+        Taskbar1 = New Taskbar()
+        Dashboard1 = New Dashboard()
+        WeekTaskbar1 = New WeekTaskbar()
+        CType(MainDisplay, ComponentModel.ISupportInitialize).BeginInit()
+        MainDisplay.Panel1.SuspendLayout()
+        MainDisplay.Panel2.SuspendLayout()
+        MainDisplay.SuspendLayout()
+        SuspendLayout()
+        ' 
+        ' MainDisplay
+        ' 
+        MainDisplay.BackColor = Color.FromArgb(CByte(18), CByte(88), CByte(108))
+        MainDisplay.Dock = DockStyle.Fill
+        MainDisplay.Location = New Point(0, 0)
+        MainDisplay.Name = "MainDisplay"
+        MainDisplay.Orientation = Orientation.Horizontal
+        ' 
+        ' MainDisplay.Panel1
+        ' 
+        MainDisplay.Panel1.Controls.Add(Taskbar1)
+        ' 
+        ' MainDisplay.Panel2
+        ' 
+        MainDisplay.Panel2.AutoScroll = True
+        MainDisplay.Panel2.Controls.Add(Dashboard1)
+        MainDisplay.Size = New Size(1262, 673)
+        MainDisplay.SplitterDistance = 108
+        MainDisplay.SplitterWidth = 1
+        MainDisplay.TabIndex = 0
+        ' 
+        ' Taskbar1
+        ' 
+        Taskbar1.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        Taskbar1.BorderStyle = BorderStyle.FixedSingle
+        Taskbar1.Dock = DockStyle.Fill
+        Taskbar1.Location = New Point(0, 0)
+        Taskbar1.Name = "Taskbar1"
+        Taskbar1.Size = New Size(1262, 108)
+        Taskbar1.TabIndex = 0
+        ' 
+        ' Dashboard1
+        ' 
+        Dashboard1.BackgroundImage = CType(resources.GetObject("Dashboard1.BackgroundImage"), Image)
+        Dashboard1.BackgroundImageLayout = ImageLayout.Stretch
+        Dashboard1.Dock = DockStyle.Fill
+        Dashboard1.Location = New Point(0, 0)
+        Dashboard1.Name = "Dashboard1"
+        Dashboard1.Size = New Size(1262, 564)
+        Dashboard1.TabIndex = 1
+        ' 
+        ' Form1
+        ' 
+        AutoScroll = True
+        AutoSize = True
+        ClientSize = New Size(1262, 673)
+        Controls.Add(MainDisplay)
+        MaximizeBox = False
+        MinimizeBox = False
+        Name = "Form1"
+        MainDisplay.Panel1.ResumeLayout(False)
+        MainDisplay.Panel2.ResumeLayout(False)
+        CType(MainDisplay, ComponentModel.ISupportInitialize).EndInit()
+        MainDisplay.ResumeLayout(False)
+        ResumeLayout(False)
+
+    End Sub
+
+
+
+End Class
