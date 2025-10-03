@@ -6,14 +6,14 @@
         AddHandler Taskbar1.FinalsBtn.Click, AddressOf FinalsBtn_Click
         AddHandler Taskbar1.AboutMeBtn.Click, AddressOf AboutMe_Click
         AddHandler Taskbar1.ExitBtn.Click, AddressOf Me.Close
-        'AddHandler WeekTaskbar1.MidtermBtn.Click, AddressOf MidtermBtn_Click
+        AddHandler WeekTaskbar1.MidtermBtn.Click, AddressOf MidtermBtn_Click
     End Sub
 
     Dim DisplayMidterm As New MidtermSelect
     'Dim DisplayFinals As New FinalsSelect
 
     '' I reused this function from my previous project.
-    Private Sub LoadForm(PanelLoad As Object) '' takes class(object)
+    Public Sub LoadForm(PanelLoad As Object) '' takes class(object)
         PanelLoad.Dock = DockStyle.Fill
         MainDisplay.Panel2.Controls.Clear()
         MainDisplay.Panel2.Controls.Add(PanelLoad) ''Loads it in panel2. 
@@ -31,4 +31,8 @@
         MessageBox.Show("About Me Clicked")
     End Sub
 
+    Public Sub LoadWeek(DisplayForms As Object)
+        LoadForm(DisplayForms)
+
+    End Sub
 End Class

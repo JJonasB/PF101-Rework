@@ -60,8 +60,18 @@ Partial Class Form1
         Dashboard1.Size = New Size(1262, 564)
         Dashboard1.TabIndex = 1
         ' 
+        ' WeekTaskbar1
+        ' 
+        WeekTaskbar1.AutoSize = True
+        WeekTaskbar1.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        WeekTaskbar1.Location = New Point(0, 0)
+        WeekTaskbar1.Name = "WeekTaskbar1"
+        WeekTaskbar1.Size = New Size(1278, 106)
+        WeekTaskbar1.TabIndex = 0
+        ' 
         ' Form1
         ' 
+        AutoScaleMode = AutoScaleMode.Inherit
         AutoScroll = True
         AutoSize = True
         ClientSize = New Size(1262, 673)
@@ -69,6 +79,7 @@ Partial Class Form1
         MaximizeBox = False
         MinimizeBox = False
         Name = "Form1"
+        StartPosition = FormStartPosition.CenterScreen
         MainDisplay.Panel1.ResumeLayout(False)
         MainDisplay.Panel2.ResumeLayout(False)
         CType(MainDisplay, ComponentModel.ISupportInitialize).EndInit()

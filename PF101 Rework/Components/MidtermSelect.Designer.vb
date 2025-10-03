@@ -22,41 +22,6 @@ Partial Class MidtermSelect
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Dim CodeIcon As PictureBox
-        Dim PictureBox1 As PictureBox
-        Dim PictureBox2 As PictureBox
-        Dim PictureBox3 As PictureBox
-        Dim PictureBox4 As PictureBox
-        Dim PictureBox5 As PictureBox
-        Dim PictureBox6 As PictureBox
-        Dim PictureBox7 As PictureBox
-        Dim Label1 As Label
-        Dim Label2 As Label
-        Dim Label4 As Label
-        Dim Label3 As Label
-        Dim Label5 As Label
-        Dim Label6 As Label
-        Dim Label7 As Label
-        Dim Label8 As Label
-        Dim Label9 As Label
-        Dim Label10 As Label
-        Dim Label11 As Label
-        Dim Label12 As Label
-        Dim Label13 As Label
-        Dim Label14 As Label
-        Dim Label15 As Label
-        Dim Label16 As Label
-        BackgroundPanel = New Panel()
-        Week8Btn = New Button()
-        Week4Btn = New Button()
-        Week7Btn = New Button()
-        Week6Btn = New Button()
-        Week3Btn = New Button()
-        Week5Btn = New Button()
-        Week2Btn = New Button()
-        Week1Btn = New Button()
-        MidtermsDescLbl = New Label()
-        MidtermsLbl = New Label()
         CodeIcon = New PictureBox()
         PictureBox1 = New PictureBox()
         PictureBox2 = New PictureBox()
@@ -81,6 +46,17 @@ Partial Class MidtermSelect
         Label14 = New Label()
         Label15 = New Label()
         Label16 = New Label()
+        BackgroundPanel = New Panel()
+        Week8Btn = New Button()
+        Week4Btn = New Button()
+        Week7Btn = New Button()
+        Week6Btn = New Button()
+        Week3Btn = New Button()
+        Week5Btn = New Button()
+        Week2Btn = New Button()
+        Week1Btn = New Button()
+        MidtermsDescLbl = New Label()
+        MidtermsLbl = New Label()
         CType(CodeIcon, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
@@ -184,7 +160,6 @@ Partial Class MidtermSelect
         ' 
         Label1.AutoSize = True
         Label1.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label1.FlatStyle = FlatStyle.Flat
         Label1.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label1.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label1.Location = New Point(94, 203)
@@ -197,7 +172,6 @@ Partial Class MidtermSelect
         ' 
         Label2.AutoSize = True
         Label2.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label2.FlatStyle = FlatStyle.Flat
         Label2.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label2.Location = New Point(94, 231)
         Label2.MaximumSize = New Size(247, 0)
@@ -210,7 +184,6 @@ Partial Class MidtermSelect
         ' 
         Label4.AutoSize = True
         Label4.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label4.FlatStyle = FlatStyle.Flat
         Label4.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label4.Location = New Point(387, 231)
         Label4.MaximumSize = New Size(247, 0)
@@ -223,7 +196,6 @@ Partial Class MidtermSelect
         ' 
         Label3.AutoSize = True
         Label3.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label3.FlatStyle = FlatStyle.Flat
         Label3.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label3.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label3.Location = New Point(387, 203)
@@ -236,7 +208,6 @@ Partial Class MidtermSelect
         ' 
         Label5.AutoSize = True
         Label5.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label5.FlatStyle = FlatStyle.Flat
         Label5.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label5.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label5.Location = New Point(676, 203)
@@ -249,7 +220,6 @@ Partial Class MidtermSelect
         ' 
         Label6.AutoSize = True
         Label6.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label6.FlatStyle = FlatStyle.Flat
         Label6.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label6.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label6.Location = New Point(962, 203)
@@ -262,20 +232,18 @@ Partial Class MidtermSelect
         ' 
         Label7.AutoSize = True
         Label7.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label7.FlatStyle = FlatStyle.Flat
         Label7.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label7.Location = New Point(676, 231)
         Label7.MaximumSize = New Size(247, 0)
         Label7.Name = "Label7"
-        Label7.Size = New Size(247, 40)
+        Label7.Size = New Size(216, 40)
         Label7.TabIndex = 4
-        Label7.Text = "Just some explaination here nothing" & vbCrLf & " to worry about"
+        Label7.Text = "Getting Started With Microsoft Visual Basic NET"
         ' 
         ' Label8
         ' 
         Label8.AutoSize = True
         Label8.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label8.FlatStyle = FlatStyle.Flat
         Label8.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label8.Location = New Point(962, 231)
         Label8.MaximumSize = New Size(247, 0)
@@ -288,7 +256,6 @@ Partial Class MidtermSelect
         ' 
         Label9.AutoSize = True
         Label9.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label9.FlatStyle = FlatStyle.Flat
         Label9.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label9.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label9.Location = New Point(94, 397)
@@ -301,7 +268,6 @@ Partial Class MidtermSelect
         ' 
         Label10.AutoSize = True
         Label10.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label10.FlatStyle = FlatStyle.Flat
         Label10.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label10.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label10.Location = New Point(676, 397)
@@ -314,7 +280,6 @@ Partial Class MidtermSelect
         ' 
         Label11.AutoSize = True
         Label11.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label11.FlatStyle = FlatStyle.Flat
         Label11.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label11.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label11.Location = New Point(387, 397)
@@ -327,7 +292,6 @@ Partial Class MidtermSelect
         ' 
         Label12.AutoSize = True
         Label12.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label12.FlatStyle = FlatStyle.Flat
         Label12.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label12.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label12.Location = New Point(962, 397)
@@ -340,7 +304,6 @@ Partial Class MidtermSelect
         ' 
         Label13.AutoSize = True
         Label13.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label13.FlatStyle = FlatStyle.Flat
         Label13.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label13.Location = New Point(94, 425)
         Label13.MaximumSize = New Size(247, 0)
@@ -353,7 +316,6 @@ Partial Class MidtermSelect
         ' 
         Label14.AutoSize = True
         Label14.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label14.FlatStyle = FlatStyle.Flat
         Label14.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label14.Location = New Point(676, 425)
         Label14.MaximumSize = New Size(247, 0)
@@ -366,7 +328,6 @@ Partial Class MidtermSelect
         ' 
         Label15.AutoSize = True
         Label15.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label15.FlatStyle = FlatStyle.Flat
         Label15.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label15.Location = New Point(387, 425)
         Label15.MaximumSize = New Size(247, 0)
@@ -379,7 +340,6 @@ Partial Class MidtermSelect
         ' 
         Label16.AutoSize = True
         Label16.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label16.FlatStyle = FlatStyle.Flat
         Label16.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
         Label16.Location = New Point(962, 425)
         Label16.MaximumSize = New Size(247, 0)
@@ -541,8 +501,8 @@ Partial Class MidtermSelect
         ' 
         ' MidtermSelect
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
-        AutoScaleMode = AutoScaleMode.Font
+        AutoScaleDimensions = New SizeF(120F, 120F)
+        AutoScaleMode = AutoScaleMode.Dpi
         BackColor = Color.FromArgb(CByte(16), CByte(23), CByte(41))
         Controls.Add(BackgroundPanel)
         Name = "MidtermSelect"
@@ -573,5 +533,27 @@ Partial Class MidtermSelect
     Friend WithEvents Week2Btn As Button
     Friend WithEvents Label1 As Label
     Friend WithEvents Label2 As Label
+    Friend WithEvents CodeIcon As PictureBox
+    Friend WithEvents PictureBox1 As PictureBox
+    Friend WithEvents PictureBox2 As PictureBox
+    Friend WithEvents PictureBox3 As PictureBox
+    Friend WithEvents PictureBox4 As PictureBox
+    Friend WithEvents PictureBox5 As PictureBox
+    Friend WithEvents PictureBox6 As PictureBox
+    Friend WithEvents PictureBox7 As PictureBox
+    Friend WithEvents Label4 As Label
+    Friend WithEvents Label3 As Label
+    Friend WithEvents Label5 As Label
+    Friend WithEvents Label6 As Label
+    Friend WithEvents Label7 As Label
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label10 As Label
+    Friend WithEvents Label11 As Label
+    Friend WithEvents Label12 As Label
+    Friend WithEvents Label13 As Label
+    Friend WithEvents Label14 As Label
+    Friend WithEvents Label15 As Label
+    Friend WithEvents Label16 As Label
 
 End Class

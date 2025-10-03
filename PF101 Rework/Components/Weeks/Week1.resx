@@ -117,16 +117,104 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="PPTPanel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>48, 81</value>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ImgNext.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
-  <data name="PPTPanel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1130, 309</value>
+  <data name="ImgNext.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="ImgNext.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1023, 863</value>
+  </data>
+  <data name="ImgNext.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 60</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="PPTPanel.TabIndex" type="System.Int32, mscorlib">
+  <data name="ImgNext.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="ImgNext.Text" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="&gt;&gt;ImgNext.Name" xml:space="preserve">
+    <value>ImgNext</value>
+  </data>
+  <data name="&gt;&gt;ImgNext.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ImgNext.Parent" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;ImgNext.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="ImgBack.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="ImgBack.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="ImgBack.Location" type="System.Drawing.Point, System.Drawing">
+    <value>837, 863</value>
+  </data>
+  <data name="ImgBack.Size" type="System.Drawing.Size, System.Drawing">
+    <value>128, 60</value>
+  </data>
+  <data name="ImgBack.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="ImgBack.Text" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="&gt;&gt;ImgBack.Name" xml:space="preserve">
+    <value>ImgBack</value>
+  </data>
+  <data name="&gt;&gt;ImgBack.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ImgBack.Parent" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;ImgBack.ZOrder" xml:space="preserve">
     <value>1</value>
+  </data>
+  <data name="WeekPicture.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="WeekPicture.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="WeekPicture.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1117, 791</value>
+  </data>
+  <data name="WeekPicture.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>StretchImage</value>
+  </data>
+  <data name="WeekPicture.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;WeekPicture.Name" xml:space="preserve">
+    <value>WeekPicture</value>
+  </data>
+  <data name="&gt;&gt;WeekPicture.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;WeekPicture.Parent" xml:space="preserve">
+    <value>PPTPanel</value>
+  </data>
+  <data name="&gt;&gt;WeekPicture.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="PPTPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 47</value>
+  </data>
+  <data name="PPTPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1117, 791</value>
+  </data>
+  <data name="PPTPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
   </data>
   <data name="&gt;&gt;PPTPanel.Name" xml:space="preserve">
     <value>PPTPanel</value>
@@ -138,7 +226,7 @@
     <value>Panel1</value>
   </data>
   <data name="&gt;&gt;PPTPanel.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="Label1.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -147,16 +235,19 @@
     <value>Segoe UI Semibold, 12pt, style=Bold</value>
   </data>
   <data name="Label1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>48, 38</value>
+    <value>22, 16</value>
   </data>
   <data name="Label1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>163, 28</value>
+    <value>86, 28</value>
   </data>
   <data name="Label1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Lesson Materials</value>
+    <value>Syllabus</value>
+  </data>
+  <data name="Label1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
   <data name="&gt;&gt;Label1.Name" xml:space="preserve">
     <value>Label1</value>
@@ -168,13 +259,13 @@
     <value>Panel1</value>
   </data>
   <data name="&gt;&gt;Label1.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="Panel1.Location" type="System.Drawing.Point, System.Drawing">
     <value>29, 27</value>
   </data>
   <data name="Panel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1211, 417</value>
+    <value>1153, 967</value>
   </data>
   <data name="Panel1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -201,7 +292,7 @@
     <value>True</value>
   </data>
   <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1262, 1082</value>
+    <value>1262, 1347</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>Week1</value>
