@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
+  <!--
+    Microsoft ResX Schema
+
     Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
     associated with the data types.
-    
+
     Example:
-    
+
     ... ado.net/XML headers & schema ...
     <resheader name="resmimetype">text/microsoft-resx</resheader>
     <resheader name="version">2.0</resheader>
@@ -26,36 +26,36 @@
         <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
         <comment>This is a comment</comment>
     </data>
-                
-    There are any number of "resheader" rows that contain simple 
+
+    There are any number of "resheader" rows that contain simple
     name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
     mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
     extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
     read any of the formats listed below.
-    
+
     mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
             : and then encoded with base64 encoding.
-    
+
     mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
             : and then encoded with base64 encoding.
 
     mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
+    value   : The object must be serialized into a byte array
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
@@ -282,80 +282,176 @@
   <data name="&gt;&gt;Panel1.ZOrder" xml:space="preserve">
     <value>3</value>
   </data>
-  <data name="Button1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+  <data name="PrintDialog.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
   </data>
-  <data name="Button1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>33, 256</value>
+  <data name="PrintDialog.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
   </data>
-  <data name="Button1.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="PrintDialog.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 327</value>
+  </data>
+  <data name="PrintDialog.Size" type="System.Drawing.Size, System.Drawing">
     <value>500, 41</value>
   </data>
-  <data name="Button1.TabIndex" type="System.Int32, mscorlib">
+  <data name="PrintDialog.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
   </data>
-  <data name="Button1.Text" xml:space="preserve">
-    <value>Run Program</value>
+  <data name="PrintDialog.Text" xml:space="preserve">
+    <value>Run PrintDialog</value>
   </data>
-  <data name="&gt;&gt;Button1.Name" xml:space="preserve">
-    <value>Button1</value>
+  <data name="&gt;&gt;PrintDialog.Name" xml:space="preserve">
+    <value>PrintDialog</value>
   </data>
-  <data name="&gt;&gt;Button1.Type" xml:space="preserve">
+  <data name="&gt;&gt;PrintDialog.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;Button1.Parent" xml:space="preserve">
+  <data name="&gt;&gt;PrintDialog.Parent" xml:space="preserve">
     <value>Panel2</value>
   </data>
-  <data name="&gt;&gt;Button1.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;PrintDialog.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="RichTextBox1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>33, 343</value>
+  <data name="SaveFileDialogBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
-  <data name="RichTextBox1.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="SaveFileDialogBtn.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="SaveFileDialogBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 268</value>
+  </data>
+  <data name="SaveFileDialogBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>500, 41</value>
+  </data>
+  <data name="SaveFileDialogBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="SaveFileDialogBtn.Text" xml:space="preserve">
+    <value>Run SaveFileDialog</value>
+  </data>
+  <data name="&gt;&gt;SaveFileDialogBtn.Name" xml:space="preserve">
+    <value>SaveFileDialogBtn</value>
+  </data>
+  <data name="&gt;&gt;SaveFileDialogBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SaveFileDialogBtn.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;SaveFileDialogBtn.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="OpenFileDialogBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="OpenFileDialogBtn.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="OpenFileDialogBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 212</value>
+  </data>
+  <data name="OpenFileDialogBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>500, 41</value>
+  </data>
+  <data name="OpenFileDialogBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="OpenFileDialogBtn.Text" xml:space="preserve">
+    <value>Run OpenFileDialog</value>
+  </data>
+  <data name="&gt;&gt;OpenFileDialogBtn.Name" xml:space="preserve">
+    <value>OpenFileDialogBtn</value>
+  </data>
+  <data name="&gt;&gt;OpenFileDialogBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;OpenFileDialogBtn.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;OpenFileDialogBtn.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="FontDialogBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="FontDialogBtn.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="FontDialogBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 156</value>
+  </data>
+  <data name="FontDialogBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>500, 41</value>
+  </data>
+  <data name="FontDialogBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="FontDialogBtn.Text" xml:space="preserve">
+    <value>Run FontDialog</value>
+  </data>
+  <data name="&gt;&gt;FontDialogBtn.Name" xml:space="preserve">
+    <value>FontDialogBtn</value>
+  </data>
+  <data name="&gt;&gt;FontDialogBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FontDialogBtn.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;FontDialogBtn.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="ColorDialogBtn.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="ColorDialogBtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 100</value>
+  </data>
+  <data name="ColorDialogBtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>500, 41</value>
+  </data>
+  <data name="ColorDialogBtn.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="ColorDialogBtn.Text" xml:space="preserve">
+    <value>Run ColorDialog</value>
+  </data>
+  <data name="&gt;&gt;ColorDialogBtn.Name" xml:space="preserve">
+    <value>ColorDialogBtn</value>
+  </data>
+  <data name="&gt;&gt;ColorDialogBtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColorDialogBtn.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;ColorDialogBtn.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="OutputTxt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 426</value>
+  </data>
+  <data name="OutputTxt.Size" type="System.Drawing.Size, System.Drawing">
     <value>500, 160</value>
   </data>
-  <data name="RichTextBox1.TabIndex" type="System.Int32, mscorlib">
+  <data name="OutputTxt.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
-  <data name="RichTextBox1.Text" xml:space="preserve">
+  <data name="OutputTxt.Text" xml:space="preserve">
     <value />
   </data>
-  <data name="&gt;&gt;RichTextBox1.Name" xml:space="preserve">
-    <value>RichTextBox1</value>
+  <data name="&gt;&gt;OutputTxt.Name" xml:space="preserve">
+    <value>OutputTxt</value>
   </data>
-  <data name="&gt;&gt;RichTextBox1.Type" xml:space="preserve">
+  <data name="&gt;&gt;OutputTxt.Type" xml:space="preserve">
     <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;RichTextBox1.Parent" xml:space="preserve">
+  <data name="&gt;&gt;OutputTxt.Parent" xml:space="preserve">
     <value>Panel2</value>
   </data>
-  <data name="&gt;&gt;RichTextBox1.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="Input.Location" type="System.Drawing.Point, System.Drawing">
-    <value>33, 97</value>
-  </data>
-  <data name="Input.Size" type="System.Drawing.Size, System.Drawing">
-    <value>500, 140</value>
-  </data>
-  <data name="Input.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="Input.Text" xml:space="preserve">
-    <value />
-  </data>
-  <data name="&gt;&gt;Input.Name" xml:space="preserve">
-    <value>Input</value>
-  </data>
-  <data name="&gt;&gt;Input.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;Input.Parent" xml:space="preserve">
-    <value>Panel2</value>
-  </data>
-  <data name="&gt;&gt;Input.ZOrder" xml:space="preserve">
-    <value>2</value>
+  <data name="&gt;&gt;OutputTxt.ZOrder" xml:space="preserve">
+    <value>5</value>
   </data>
   <data name="Label4.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -367,7 +463,7 @@
     <value>NoControl</value>
   </data>
   <data name="Label4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>22, 313</value>
+    <value>22, 396</value>
   </data>
   <data name="Label4.Size" type="System.Drawing.Size, System.Drawing">
     <value>61, 20</value>
@@ -391,7 +487,7 @@
     <value>Panel2</value>
   </data>
   <data name="&gt;&gt;Label4.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>6</value>
   </data>
   <data name="Label3.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -427,7 +523,7 @@
     <value>Panel2</value>
   </data>
   <data name="&gt;&gt;Label3.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>7</value>
   </data>
   <data name="Label2.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -463,13 +559,13 @@
     <value>Panel2</value>
   </data>
   <data name="&gt;&gt;Label2.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>8</value>
   </data>
   <data name="Panel2.Location" type="System.Drawing.Point, System.Drawing">
     <value>684, 27</value>
   </data>
   <data name="Panel2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>558, 539</value>
+    <value>558, 653</value>
   </data>
   <data name="Panel2.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -526,13 +622,60 @@
     <value>13, 55</value>
   </data>
   <data name="RichTextBox2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>593, 377</value>
+    <value>531, 377</value>
   </data>
   <data name="RichTextBox2.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="RichTextBox2.Text" xml:space="preserve">
-    <value />
+    <value>Private Sub ColorDialogBtn_Click(sender As Object, e As EventArgs) Handles ColorDialogBtn.Click
+    'Color Dialog
+    If ColorDialog1.ShowDialog() = DialogResult.OK Then
+        OutputTxt.ForeColor = ColorDialog1.Color
+        OutputTxt.Text = "You selected the color: " &amp; ColorDialog1.Color.ToString()
+    Else
+        OutputTxt.Text = "Color dialog was canceled."
+    End If
+End Sub
+
+Private Sub FontDialogBtn_Click(sender As Object, e As EventArgs) Handles FontDialogBtn.Click
+    'Font Dialog
+    If FontDialog1.ShowDialog() = DialogResult.OK Then
+        OutputTxt.Font = FontDialog1.Font
+        OutputTxt.Text = "You selected the font: " &amp; FontDialog1.Font.ToString()
+    Else
+        OutputTxt.Text = "Font dialog was canceled."
+    End If
+End Sub
+
+Private Sub OpenFileDialogBtn_Click(sender As Object, e As EventArgs) Handles OpenFileDialogBtn.Click
+    'Open File Dialog
+    If OpenFileDialog1.ShowDialog() = DialogResult.OK Then
+        OutputTxt.Text = "You selected the file: " &amp; OpenFileDialog1.FileName
+    Else
+        OutputTxt.Text = "Open file dialog was canceled."
+    End If
+End Sub
+
+Private Sub SaveFileDialogBtn_Click(sender As Object, e As EventArgs) Handles SaveFileDialogBtn.Click
+    'Save File Dialog
+    If SaveFileDialog1.ShowDialog() = DialogResult.OK Then
+        OutputTxt.Text = "You selected to save the file: " &amp; SaveFileDialog1.FileName
+        'creates a file at the selected location
+        System.IO.File.WriteAllText(SaveFileDialog1.FileName, "This is a test file created by SaveFileDialog.")
+    Else
+        OutputTxt.Text = "Save file dialog was canceled."
+    End If
+End Sub
+
+Private Sub PrintDialog_Click(sender As Object, e As EventArgs) Handles PrintDialog.Click
+    'Print Dialog
+    If PrintDialog1.ShowDialog() = DialogResult.OK Then
+        OutputTxt.Text = "Print dialog confirmed. (PANO MAG PRINT THO)"
+    Else
+        OutputTxt.Text = "Print dialog was canceled."
+    End If
+End Sub</value>
   </data>
   <data name="&gt;&gt;RichTextBox2.Name" xml:space="preserve">
     <value>RichTextBox2</value>
@@ -547,10 +690,10 @@
     <value>1</value>
   </data>
   <data name="Panel3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>29, 856</value>
+    <value>684, 714</value>
   </data>
   <data name="Panel3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>620, 478</value>
+    <value>558, 478</value>
   </data>
   <data name="Panel3.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -566,6 +709,166 @@
   </data>
   <data name="&gt;&gt;Panel3.ZOrder" xml:space="preserve">
     <value>1</value>
+  </data>
+  <data name="Label10.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="Label10.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 8pt, style=Bold</value>
+  </data>
+  <data name="Label10.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="Label10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>43, 238</value>
+  </data>
+  <data name="Label10.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>544, 0</value>
+  </data>
+  <data name="Label10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>543, 266</value>
+  </data>
+  <data name="Label10.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="Label10.Text" xml:space="preserve">
+    <value>1. ColorDialog
+It represents a common dialog box that displays available colors along with controls that enable the user to define custom colors.
+2.  FontDialog
+It prompts the user to choose a font from among those installed on the local computer and lets the user select the font, font size, and color.
+3.  OpenFileDialog
+It prompts the user to open a file and allows the user to select a file to open.
+4.  SaveFileDialog
+It prompts the user to select a location for saving a file and allows the user to specify the name of the file to save data.
+5.  PrintDialog
+It lets the user to print documents by selecting a printer and choosing which sections of the document to print from a Windows Forms application.</value>
+  </data>
+  <data name="Label10.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;Label10.Name" xml:space="preserve">
+    <value>Label10</value>
+  </data>
+  <data name="&gt;&gt;Label10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label10.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;Label10.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Label9.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="Label9.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 12pt, style=Bold</value>
+  </data>
+  <data name="Label9.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="Label9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 210</value>
+  </data>
+  <data name="Label9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>196, 28</value>
+  </data>
+  <data name="Label9.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Label9.Text" xml:space="preserve">
+    <value>Types of DialogBoxs</value>
+  </data>
+  <data name="Label9.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;Label9.Name" xml:space="preserve">
+    <value>Label9</value>
+  </data>
+  <data name="&gt;&gt;Label9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label9.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;Label9.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Label8.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="Label8.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 8pt, style=Bold</value>
+  </data>
+  <data name="Label8.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="Label8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>43, 93</value>
+  </data>
+  <data name="Label8.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>544, 0</value>
+  </data>
+  <data name="Label8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>540, 114</value>
+  </data>
+  <data name="Label8.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="Label8.Text" xml:space="preserve">
+    <value>There are many built-in dialog boxes to be used in Windows forms for various tasks like opening and saving files, printing a page, providing choices for colors, fonts, page setup, etc., to the user of an application. These built-in dialog boxes reduce the developer's time and workload.
+All of these dialog box control classes inherit from the CommonDialog class and override the RunDialog() function of the base class to create the specific dialog box.</value>
+  </data>
+  <data name="Label8.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;Label8.Name" xml:space="preserve">
+    <value>Label8</value>
+  </data>
+  <data name="&gt;&gt;Label8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label8.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;Label8.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Label7.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="Label7.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 12pt, style=Bold</value>
+  </data>
+  <data name="Label7.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="Label7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>22, 65</value>
+  </data>
+  <data name="Label7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 28</value>
+  </data>
+  <data name="Label7.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Label7.Text" xml:space="preserve">
+    <value>DialogBox</value>
+  </data>
+  <data name="Label7.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;Label7.Name" xml:space="preserve">
+    <value>Label7</value>
+  </data>
+  <data name="&gt;&gt;Label7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label7.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;Label7.ZOrder" xml:space="preserve">
+    <value>3</value>
   </data>
   <data name="Label6.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -601,13 +904,13 @@
     <value>Panel4</value>
   </data>
   <data name="&gt;&gt;Label6.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>4</value>
   </data>
   <data name="Panel4.Location" type="System.Drawing.Point, System.Drawing">
     <value>29, 437</value>
   </data>
   <data name="Panel4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>620, 377</value>
+    <value>620, 530</value>
   </data>
   <data name="Panel4.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -624,9 +927,27 @@
   <data name="&gt;&gt;Panel4.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="$this.Localizable" type="System.Boolean, mscorlib">
+  <metadata name="ColorDialog1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="FontDialog1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>166, 17</value>
+  </metadata>
+  <metadata name="OpenFileDialog1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>308, 17</value>
+  </metadata>
+  <metadata name="SaveFileDialog1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>480, 17</value>
+  </metadata>
+  <metadata name="PrintDialog1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>647, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
-  </data>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>34</value>
+  </metadata>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
     <value>120, 120</value>
   </data>
@@ -636,8 +957,38 @@
   <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
     <value>1262, 1347</value>
   </data>
+  <data name="&gt;&gt;ColorDialog1.Name" xml:space="preserve">
+    <value>ColorDialog1</value>
+  </data>
+  <data name="&gt;&gt;ColorDialog1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColorDialog, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;FontDialog1.Name" xml:space="preserve">
+    <value>FontDialog1</value>
+  </data>
+  <data name="&gt;&gt;FontDialog1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FontDialog, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;OpenFileDialog1.Name" xml:space="preserve">
+    <value>OpenFileDialog1</value>
+  </data>
+  <data name="&gt;&gt;OpenFileDialog1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.OpenFileDialog, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SaveFileDialog1.Name" xml:space="preserve">
+    <value>SaveFileDialog1</value>
+  </data>
+  <data name="&gt;&gt;SaveFileDialog1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SaveFileDialog, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PrintDialog1.Name" xml:space="preserve">
+    <value>PrintDialog1</value>
+  </data>
+  <data name="&gt;&gt;PrintDialog1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PrintDialog, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
-    <value>Week2</value>
+    <value>Week8</value>
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.UserControl, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>

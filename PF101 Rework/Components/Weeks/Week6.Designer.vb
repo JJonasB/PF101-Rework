@@ -30,12 +30,18 @@ Partial Class Week6
         WeekPicture = New PictureBox()
         Label1 = New Label()
         WeatherColdRB = New Panel()
+        ComparingStringsInput2 = New RichTextBox()
+        LoopingPatternInput = New RichTextBox()
+        LoopingInput = New RichTextBox()
+        ComparingStringsInput1 = New RichTextBox()
+        LoopingBtn = New Button()
+        ComparingStringsBtn = New Button()
         LogicalOperatorsSubmitBtn = New Button()
         TableLayoutPanel1 = New TableLayoutPanel()
         LogicalInputCategory = New ComboBox()
         Label29 = New Label()
         Label28 = New Label()
-        LogicalAnswerLb = New Label()
+        LogicalOutput = New Label()
         LogicalInput1 = New ComboBox()
         LogicalInput2 = New ComboBox()
         ColdWeatherRB = New RadioButton()
@@ -44,6 +50,7 @@ Partial Class Week6
         WeatherBtn = New Button()
         IfThenStatementbtn = New Button()
         RelationalOperatorBtn = New Button()
+        ComparingStringsOutput = New RichTextBox()
         SelectCaseExampleOutput = New RichTextBox()
         IfthenStatementOutput = New RichTextBox()
         RelationalOperatorOutput = New RichTextBox()
@@ -51,6 +58,7 @@ Partial Class Week6
         SelectCaseExampleInput = New RichTextBox()
         IfThenStatementTxt = New RichTextBox()
         RelationalIntegerInput1 = New RichTextBox()
+        Label31 = New Label()
         Label24 = New Label()
         Label14 = New Label()
         Label4 = New Label()
@@ -60,6 +68,13 @@ Partial Class Week6
         Label15 = New Label()
         Label18 = New Label()
         Label23 = New Label()
+        Label33 = New Label()
+        Label38 = New Label()
+        Label39 = New Label()
+        Label37 = New Label()
+        Label32 = New Label()
+        Label36 = New Label()
+        Label30 = New Label()
         Label26 = New Label()
         Label22 = New Label()
         Label17 = New Label()
@@ -72,10 +87,12 @@ Partial Class Week6
         RichTextBox2 = New RichTextBox()
         Panel4 = New Panel()
         Label20 = New Label()
+        Label35 = New Label()
         Label27 = New Label()
         Label21 = New Label()
         Label12 = New Label()
         Label11 = New Label()
+        Label34 = New Label()
         Label7 = New Label()
         Label25 = New Label()
         Label19 = New Label()
@@ -142,6 +159,12 @@ Partial Class Week6
         ' WeatherColdRB
         ' 
         WeatherColdRB.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        WeatherColdRB.Controls.Add(ComparingStringsInput2)
+        WeatherColdRB.Controls.Add(LoopingPatternInput)
+        WeatherColdRB.Controls.Add(LoopingInput)
+        WeatherColdRB.Controls.Add(ComparingStringsInput1)
+        WeatherColdRB.Controls.Add(LoopingBtn)
+        WeatherColdRB.Controls.Add(ComparingStringsBtn)
         WeatherColdRB.Controls.Add(LogicalOperatorsSubmitBtn)
         WeatherColdRB.Controls.Add(TableLayoutPanel1)
         WeatherColdRB.Controls.Add(ColdWeatherRB)
@@ -150,6 +173,7 @@ Partial Class Week6
         WeatherColdRB.Controls.Add(WeatherBtn)
         WeatherColdRB.Controls.Add(IfThenStatementbtn)
         WeatherColdRB.Controls.Add(RelationalOperatorBtn)
+        WeatherColdRB.Controls.Add(ComparingStringsOutput)
         WeatherColdRB.Controls.Add(SelectCaseExampleOutput)
         WeatherColdRB.Controls.Add(IfthenStatementOutput)
         WeatherColdRB.Controls.Add(RelationalOperatorOutput)
@@ -157,6 +181,7 @@ Partial Class Week6
         WeatherColdRB.Controls.Add(SelectCaseExampleInput)
         WeatherColdRB.Controls.Add(IfThenStatementTxt)
         WeatherColdRB.Controls.Add(RelationalIntegerInput1)
+        WeatherColdRB.Controls.Add(Label31)
         WeatherColdRB.Controls.Add(Label24)
         WeatherColdRB.Controls.Add(Label14)
         WeatherColdRB.Controls.Add(Label4)
@@ -166,6 +191,13 @@ Partial Class Week6
         WeatherColdRB.Controls.Add(Label15)
         WeatherColdRB.Controls.Add(Label18)
         WeatherColdRB.Controls.Add(Label23)
+        WeatherColdRB.Controls.Add(Label33)
+        WeatherColdRB.Controls.Add(Label38)
+        WeatherColdRB.Controls.Add(Label39)
+        WeatherColdRB.Controls.Add(Label37)
+        WeatherColdRB.Controls.Add(Label32)
+        WeatherColdRB.Controls.Add(Label36)
+        WeatherColdRB.Controls.Add(Label30)
         WeatherColdRB.Controls.Add(Label26)
         WeatherColdRB.Controls.Add(Label22)
         WeatherColdRB.Controls.Add(Label17)
@@ -176,6 +208,56 @@ Partial Class Week6
         WeatherColdRB.ForeColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
         resources.ApplyResources(WeatherColdRB, "WeatherColdRB")
         WeatherColdRB.Name = "WeatherColdRB"
+        ' 
+        ' ComparingStringsInput2
+        ' 
+        ComparingStringsInput2.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
+        ComparingStringsInput2.BorderStyle = BorderStyle.None
+        ComparingStringsInput2.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        resources.ApplyResources(ComparingStringsInput2, "ComparingStringsInput2")
+        ComparingStringsInput2.Name = "ComparingStringsInput2"
+        ' 
+        ' LoopingPatternInput
+        ' 
+        LoopingPatternInput.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
+        LoopingPatternInput.BorderStyle = BorderStyle.None
+        LoopingPatternInput.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        resources.ApplyResources(LoopingPatternInput, "LoopingPatternInput")
+        LoopingPatternInput.Name = "LoopingPatternInput"
+        ' 
+        ' LoopingInput
+        ' 
+        LoopingInput.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
+        LoopingInput.BorderStyle = BorderStyle.None
+        LoopingInput.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        resources.ApplyResources(LoopingInput, "LoopingInput")
+        LoopingInput.Name = "LoopingInput"
+        ' 
+        ' ComparingStringsInput1
+        ' 
+        ComparingStringsInput1.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
+        ComparingStringsInput1.BorderStyle = BorderStyle.None
+        ComparingStringsInput1.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        resources.ApplyResources(ComparingStringsInput1, "ComparingStringsInput1")
+        ComparingStringsInput1.Name = "ComparingStringsInput1"
+        ' 
+        ' LoopingBtn
+        ' 
+        LoopingBtn.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
+        LoopingBtn.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        resources.ApplyResources(LoopingBtn, "LoopingBtn")
+        LoopingBtn.ForeColor = Color.White
+        LoopingBtn.Name = "LoopingBtn"
+        LoopingBtn.UseVisualStyleBackColor = False
+        ' 
+        ' ComparingStringsBtn
+        ' 
+        ComparingStringsBtn.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
+        ComparingStringsBtn.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        resources.ApplyResources(ComparingStringsBtn, "ComparingStringsBtn")
+        ComparingStringsBtn.ForeColor = Color.White
+        ComparingStringsBtn.Name = "ComparingStringsBtn"
+        ComparingStringsBtn.UseVisualStyleBackColor = False
         ' 
         ' LogicalOperatorsSubmitBtn
         ' 
@@ -192,7 +274,7 @@ Partial Class Week6
         TableLayoutPanel1.Controls.Add(LogicalInputCategory, 2, 0)
         TableLayoutPanel1.Controls.Add(Label29, 1, 0)
         TableLayoutPanel1.Controls.Add(Label28, 0, 0)
-        TableLayoutPanel1.Controls.Add(LogicalAnswerLb, 2, 1)
+        TableLayoutPanel1.Controls.Add(LogicalOutput, 2, 1)
         TableLayoutPanel1.Controls.Add(LogicalInput1, 0, 1)
         TableLayoutPanel1.Controls.Add(LogicalInput2, 1, 1)
         TableLayoutPanel1.Name = "TableLayoutPanel1"
@@ -216,11 +298,11 @@ Partial Class Week6
         Label28.ForeColor = Color.White
         Label28.Name = "Label28"
         ' 
-        ' LogicalAnswerLb
+        ' LogicalOutput
         ' 
-        resources.ApplyResources(LogicalAnswerLb, "LogicalAnswerLb")
-        LogicalAnswerLb.ForeColor = Color.White
-        LogicalAnswerLb.Name = "LogicalAnswerLb"
+        resources.ApplyResources(LogicalOutput, "LogicalOutput")
+        LogicalOutput.ForeColor = Color.White
+        LogicalOutput.Name = "LogicalOutput"
         ' 
         ' LogicalInput1
         ' 
@@ -288,6 +370,15 @@ Partial Class Week6
         RelationalOperatorBtn.Name = "RelationalOperatorBtn"
         RelationalOperatorBtn.UseVisualStyleBackColor = False
         ' 
+        ' ComparingStringsOutput
+        ' 
+        ComparingStringsOutput.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
+        ComparingStringsOutput.BorderStyle = BorderStyle.None
+        ComparingStringsOutput.ForeColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
+        resources.ApplyResources(ComparingStringsOutput, "ComparingStringsOutput")
+        ComparingStringsOutput.Name = "ComparingStringsOutput"
+        ComparingStringsOutput.ReadOnly = True
+        ' 
         ' SelectCaseExampleOutput
         ' 
         SelectCaseExampleOutput.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
@@ -347,6 +438,12 @@ Partial Class Week6
         resources.ApplyResources(RelationalIntegerInput1, "RelationalIntegerInput1")
         RelationalIntegerInput1.Name = "RelationalIntegerInput1"
         ' 
+        ' Label31
+        ' 
+        resources.ApplyResources(Label31, "Label31")
+        Label31.ForeColor = Color.White
+        Label31.Name = "Label31"
+        ' 
         ' Label24
         ' 
         resources.ApplyResources(Label24, "Label24")
@@ -400,6 +497,48 @@ Partial Class Week6
         resources.ApplyResources(Label23, "Label23")
         Label23.ForeColor = Color.White
         Label23.Name = "Label23"
+        ' 
+        ' Label33
+        ' 
+        resources.ApplyResources(Label33, "Label33")
+        Label33.ForeColor = Color.White
+        Label33.Name = "Label33"
+        ' 
+        ' Label38
+        ' 
+        resources.ApplyResources(Label38, "Label38")
+        Label38.ForeColor = Color.White
+        Label38.Name = "Label38"
+        ' 
+        ' Label39
+        ' 
+        resources.ApplyResources(Label39, "Label39")
+        Label39.ForeColor = Color.White
+        Label39.Name = "Label39"
+        ' 
+        ' Label37
+        ' 
+        resources.ApplyResources(Label37, "Label37")
+        Label37.ForeColor = Color.White
+        Label37.Name = "Label37"
+        ' 
+        ' Label32
+        ' 
+        resources.ApplyResources(Label32, "Label32")
+        Label32.ForeColor = Color.White
+        Label32.Name = "Label32"
+        ' 
+        ' Label36
+        ' 
+        resources.ApplyResources(Label36, "Label36")
+        Label36.ForeColor = Color.White
+        Label36.Name = "Label36"
+        ' 
+        ' Label30
+        ' 
+        resources.ApplyResources(Label30, "Label30")
+        Label30.ForeColor = Color.White
+        Label30.Name = "Label30"
         ' 
         ' Label26
         ' 
@@ -471,10 +610,12 @@ Partial Class Week6
         ' 
         Panel4.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
         Panel4.Controls.Add(Label20)
+        Panel4.Controls.Add(Label35)
         Panel4.Controls.Add(Label27)
         Panel4.Controls.Add(Label21)
         Panel4.Controls.Add(Label12)
         Panel4.Controls.Add(Label11)
+        Panel4.Controls.Add(Label34)
         Panel4.Controls.Add(Label7)
         Panel4.Controls.Add(Label25)
         Panel4.Controls.Add(Label19)
@@ -489,6 +630,12 @@ Partial Class Week6
         resources.ApplyResources(Label20, "Label20")
         Label20.ForeColor = Color.Gainsboro
         Label20.Name = "Label20"
+        ' 
+        ' Label35
+        ' 
+        resources.ApplyResources(Label35, "Label35")
+        Label35.ForeColor = Color.Gainsboro
+        Label35.Name = "Label35"
         ' 
         ' Label27
         ' 
@@ -513,6 +660,12 @@ Partial Class Week6
         resources.ApplyResources(Label11, "Label11")
         Label11.ForeColor = Color.Gainsboro
         Label11.Name = "Label11"
+        ' 
+        ' Label34
+        ' 
+        resources.ApplyResources(Label34, "Label34")
+        Label34.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        Label34.Name = "Label34"
         ' 
         ' Label7
         ' 
@@ -625,8 +778,25 @@ Partial Class Week6
     Friend WithEvents LogicalInputCategory As ComboBox
     Friend WithEvents Label29 As Label
     Friend WithEvents Label28 As Label
-    Friend WithEvents LogicalAnswerLb As Label
+    Friend WithEvents LogicalOutput As Label
     Friend WithEvents LogicalInput2 As ComboBox
     Friend WithEvents LogicalOperatorsSubmitBtn As Button
+    Friend WithEvents ComparingStringsInput2 As RichTextBox
+    Friend WithEvents ComparingStringsInput1 As RichTextBox
+    Friend WithEvents Label30 As Label
+    Friend WithEvents ComparingStringsOutput As RichTextBox
+    Friend WithEvents Label31 As Label
+    Friend WithEvents Label33 As Label
+    Friend WithEvents Label32 As Label
+    Friend WithEvents ComparingStringsBtn As Button
+    Friend WithEvents Label35 As Label
+    Friend WithEvents Label34 As Label
+    Friend WithEvents LoopingInput As RichTextBox
+    Friend WithEvents Label37 As Label
+    Friend WithEvents Label36 As Label
+    Friend WithEvents LoopingBtn As Button
+    Friend WithEvents Label38 As Label
+    Friend WithEvents LoopingPatternInput As RichTextBox
+    Friend WithEvents Label39 As Label
 
 End Class

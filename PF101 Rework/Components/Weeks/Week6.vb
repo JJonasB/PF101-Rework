@@ -47,7 +47,7 @@ Public Class Week6
         End If
     End Sub
 
-    Private Sub WeatherExample()
+    Private Sub WeatherExample() Handles WeatherBtn.Click
         If WarmWeatherRB.Checked Then
             MessageBox.Show("Go golfing, Mow the grass, Sit on the porch")
         ElseIf ColdWeatherRB.Checked Then
@@ -78,10 +78,74 @@ Public Class Week6
     End Sub
 
     'Logical Operators Example
-    Private Sub TruthTableExample()
-        If LogicalInputCategory.Text = String.Empty And LogicalInput1.Text = String.Empty OrElse LogicalInput2.Text = String.Empty Then
+
+    'Truth Table Example
+    Private Sub TruthTable() Handles LogicalOperatorsSubmitBtn.Click
+        Dim input1 = LogicalInput1.Text.ToLower
+        Dim input2 = LogicalInput2.Text.ToLower
+        Dim category = LogicalInputCategory.Text.ToLower
+        If input1 <> "true" AndAlso input1 <> "false" And input2 <> "true" AndAlso input2 <> "false" Then
+            MessageBox.Show("Please enter a valid input for Input 1 Or Input 2 (True/False)")
+            Return
+        End If
+        If category <> "and" AndAlso category <> "or" AndAlso category <> "xor" AndAlso category <> "not and" AndAlso category <> "not or" AndAlso category <> "not xor" Then
+            MessageBox.Show("Please enter a valid input for Category (And/Or)")
+            Return
+        End If
+        Dim bool1 = Convert.ToBoolean(input1)
+        Dim bool2 = Convert.ToBoolean(input2)
+        If category = "and" Then
+            LogicalOutput.Text = (bool1 And bool2).ToString
+        ElseIf category = "or" Then
+            LogicalOutput.Text = (bool1 Or bool2).ToString
+        ElseIf category = "xor" Then
+            LogicalOutput.Text = (bool1 Xor bool2).ToString
+        ElseIf category = "not and" Then
+            LogicalOutput.Text = (Not (bool1 And bool2)).ToString
+        ElseIf category = "not or" Then
+            LogicalOutput.Text = (Not (bool1 Or bool2)).ToString
+        ElseIf category = "not xor" Then
+            LogicalOutput.Text = (Not (bool1 Xor bool2)).ToString
+        End If
+    End Sub
+
+    'Comparing Strings Example
+    Private Sub ComparingStrings() Handles ComparingStringsBtn.Click
+        If Len(ComparingStringsInput1.Text) = 0 OrElse Len(ComparingStringsInput2.Text) = 0 Then
             MessageBox.Show("Please fill all the fields")
             Return
+        End If
+        Dim str1 = ComparingStringsInput1.Text
+        Dim str2 = ComparingStringsInput2.Text
+        Dim str1Upper = str1.ToUpper
+        Dim str2Upper = str2.ToUpper
+        Dim str1Lower = str1.ToLower
+        Dim str2Lower = str2.ToLower
+        Dim str1Length = str1.Length
+        Dim str2Length = str2.Length
+        Dim str1Trim = str1.Trim
+        Dim str2Trim = str2.Trim
+        Dim str1TrimStart = str1.TrimStart
+        Dim str2TrimStart = str2.TrimStart
+        Dim str1TrimEnd = str1.TrimEnd
+        Dim str2TrimEnd = str2.TrimEnd
+
+        If String.Equals(str1, str2, StringComparison.OrdinalIgnoreCase) Then
+            ComparingStringsOutput.Text = "The strings are equal." &
+                vbCrLf & "Uppercase: " & str1Upper & " | " & str2Upper &
+                vbCrLf & "Lowercase: " & str1Lower & " | " & str2Lower &
+                vbCrLf & "Length: " & str1Length & " | " & str2Length &
+                vbCrLf & "Trimmed: '" & str1Trim & "' | '" & str2Trim & "'" &
+                vbCrLf & "TrimStart: '" & str1TrimStart & "' | '" & str2TrimStart & "'" &
+                vbCrLf & "TrimEnd: '" & str1TrimEnd & "' | '" & str2TrimEnd & "'"
+        Else
+            ComparingStringsOutput.Text = "The strings are not equal." &
+                vbCrLf & "Uppercase: " & str1Upper & " | " & str2Upper &
+                vbCrLf & "Lowercase: " & str1Lower & " | " & str2Lower &
+                vbCrLf & "Length: " & str1Length & " | " & str2Length &
+                vbCrLf & "Trimmed: '" & str1Trim & "' | '" & str2Trim & "'" &
+                vbCrLf & "TrimStart: '" & str1TrimStart & "' | '" & str2TrimStart & "'" &
+                vbCrLf & "TrimEnd: '" & str1TrimEnd & "' | '" & str2TrimEnd & "'"
         End If
     End Sub
 
@@ -117,8 +181,36 @@ Public Class Week6
     Private Sub SelectCaseExampleBtn_click(sender As Object, e As EventArgs) Handles SelectCaseExampleBtn.Click
         SelectCaseExample(SelectCaseExampleInput.Text)
     End Sub
+    'Looping Example
+    Private Sub TriangleLoop() Handles LoopingBtn.Click
+        ' Prints a triangle pattern of asterisks
+        'Dim pattern As String = "*"
+        If IsNumeric(LoopingInput.Text) <> True Or Len(LoopingInput.Text) <= 0 Then
+            MessageBox.Show("Please enter a valid number greater than 0")
+            Return
+        End If
+        If Len(LoopingPatternInput.Text) <> 1 Then
+            MessageBox.Show("Please enter a valid character")
+            Return
+        End If
+        Dim rows As Integer = Convert.ToInt32(LoopingInput.Text)
+        Dim pattern As String = LoopingPatternInput.Text
 
-    Private Sub LogicalOperatorsSubmitBtn_Click(sender As Object, e As EventArgs) Handles LogicalOperatorsSubmitBtn.Click
+        Dim output As String = ""
+
+        For i As Integer = 1 To rows
+            For j As Integer = 1 To i
+                output &= " "
+            Next
+            For k As Integer = i To rows
+                output &= pattern
+            Next
+            output &= vbCrLf
+        Next
+        MsgBox(output, MsgBoxStyle.OkOnly, "Triangle Pattern")
+    End Sub
+
+    Private Sub LoopingBtn_Click(sender As Object, e As EventArgs) Handles LoopingBtn.Click
 
     End Sub
 End Class

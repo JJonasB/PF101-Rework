@@ -30,9 +30,12 @@ Partial Class Week8
         WeekPicture = New PictureBox()
         Label1 = New Label()
         Panel2 = New Panel()
-        Button1 = New Button()
-        RichTextBox1 = New RichTextBox()
-        Input = New RichTextBox()
+        PrintDialog = New Button()
+        SaveFileDialogBtn = New Button()
+        OpenFileDialogBtn = New Button()
+        FontDialogBtn = New Button()
+        ColorDialogBtn = New Button()
+        OutputTxt = New RichTextBox()
         Label4 = New Label()
         Label3 = New Label()
         Label2 = New Label()
@@ -40,7 +43,16 @@ Partial Class Week8
         Label5 = New Label()
         RichTextBox2 = New RichTextBox()
         Panel4 = New Panel()
+        Label10 = New Label()
+        Label9 = New Label()
+        Label8 = New Label()
+        Label7 = New Label()
         Label6 = New Label()
+        ColorDialog1 = New ColorDialog()
+        FontDialog1 = New FontDialog()
+        OpenFileDialog1 = New OpenFileDialog()
+        SaveFileDialog1 = New SaveFileDialog()
+        PrintDialog1 = New PrintDialog()
         Panel1.SuspendLayout()
         PPTPanel.SuspendLayout()
         CType(WeekPicture, ComponentModel.ISupportInitialize).BeginInit()
@@ -88,7 +100,7 @@ Partial Class Week8
         ' WeekPicture
         ' 
         resources.ApplyResources(WeekPicture, "WeekPicture")
-        WeekPicture.Image = My.Resources.Resources.Week_2_Slide1
+        WeekPicture.Image = My.Resources.Resources.Week_8_Slide1
         WeekPicture.Name = "WeekPicture"
         WeekPicture.TabStop = False
         ' 
@@ -101,9 +113,12 @@ Partial Class Week8
         ' Panel2
         ' 
         Panel2.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Panel2.Controls.Add(Button1)
-        Panel2.Controls.Add(RichTextBox1)
-        Panel2.Controls.Add(Input)
+        Panel2.Controls.Add(PrintDialog)
+        Panel2.Controls.Add(SaveFileDialogBtn)
+        Panel2.Controls.Add(OpenFileDialogBtn)
+        Panel2.Controls.Add(FontDialogBtn)
+        Panel2.Controls.Add(ColorDialogBtn)
+        Panel2.Controls.Add(OutputTxt)
         Panel2.Controls.Add(Label4)
         Panel2.Controls.Add(Label3)
         Panel2.Controls.Add(Label2)
@@ -111,31 +126,59 @@ Partial Class Week8
         resources.ApplyResources(Panel2, "Panel2")
         Panel2.Name = "Panel2"
         ' 
-        ' Button1
+        ' PrintDialog
         ' 
-        Button1.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
-        Button1.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
-        resources.ApplyResources(Button1, "Button1")
-        Button1.ForeColor = Color.White
-        Button1.Name = "Button1"
-        Button1.UseVisualStyleBackColor = False
+        PrintDialog.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
+        PrintDialog.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        resources.ApplyResources(PrintDialog, "PrintDialog")
+        PrintDialog.ForeColor = Color.White
+        PrintDialog.Name = "PrintDialog"
+        PrintDialog.UseVisualStyleBackColor = False
         ' 
-        ' RichTextBox1
+        ' SaveFileDialogBtn
         ' 
-        RichTextBox1.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
-        RichTextBox1.BorderStyle = BorderStyle.None
-        RichTextBox1.ForeColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
-        resources.ApplyResources(RichTextBox1, "RichTextBox1")
-        RichTextBox1.Name = "RichTextBox1"
-        RichTextBox1.ReadOnly = True
+        SaveFileDialogBtn.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
+        SaveFileDialogBtn.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        resources.ApplyResources(SaveFileDialogBtn, "SaveFileDialogBtn")
+        SaveFileDialogBtn.ForeColor = Color.White
+        SaveFileDialogBtn.Name = "SaveFileDialogBtn"
+        SaveFileDialogBtn.UseVisualStyleBackColor = False
         ' 
-        ' Input
+        ' OpenFileDialogBtn
         ' 
-        Input.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
-        Input.BorderStyle = BorderStyle.None
-        Input.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
-        resources.ApplyResources(Input, "Input")
-        Input.Name = "Input"
+        OpenFileDialogBtn.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
+        OpenFileDialogBtn.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        resources.ApplyResources(OpenFileDialogBtn, "OpenFileDialogBtn")
+        OpenFileDialogBtn.ForeColor = Color.White
+        OpenFileDialogBtn.Name = "OpenFileDialogBtn"
+        OpenFileDialogBtn.UseVisualStyleBackColor = False
+        ' 
+        ' FontDialogBtn
+        ' 
+        FontDialogBtn.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
+        FontDialogBtn.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        resources.ApplyResources(FontDialogBtn, "FontDialogBtn")
+        FontDialogBtn.ForeColor = Color.White
+        FontDialogBtn.Name = "FontDialogBtn"
+        FontDialogBtn.UseVisualStyleBackColor = False
+        ' 
+        ' ColorDialogBtn
+        ' 
+        ColorDialogBtn.BackColor = Color.FromArgb(CByte(0), CByte(146), CByte(184))
+        ColorDialogBtn.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        resources.ApplyResources(ColorDialogBtn, "ColorDialogBtn")
+        ColorDialogBtn.ForeColor = Color.White
+        ColorDialogBtn.Name = "ColorDialogBtn"
+        ColorDialogBtn.UseVisualStyleBackColor = False
+        ' 
+        ' OutputTxt
+        ' 
+        OutputTxt.BackColor = Color.FromArgb(CByte(10), CByte(14), CByte(26))
+        OutputTxt.BorderStyle = BorderStyle.None
+        OutputTxt.ForeColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
+        resources.ApplyResources(OutputTxt, "OutputTxt")
+        OutputTxt.Name = "OutputTxt"
+        OutputTxt.ReadOnly = True
         ' 
         ' Label4
         ' 
@@ -182,16 +225,52 @@ Partial Class Week8
         ' Panel4
         ' 
         Panel4.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        Panel4.Controls.Add(Label10)
+        Panel4.Controls.Add(Label9)
+        Panel4.Controls.Add(Label8)
+        Panel4.Controls.Add(Label7)
         Panel4.Controls.Add(Label6)
         Panel4.ForeColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
         resources.ApplyResources(Panel4, "Panel4")
         Panel4.Name = "Panel4"
+        ' 
+        ' Label10
+        ' 
+        resources.ApplyResources(Label10, "Label10")
+        Label10.ForeColor = Color.White
+        Label10.Name = "Label10"
+        ' 
+        ' Label9
+        ' 
+        resources.ApplyResources(Label9, "Label9")
+        Label9.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        Label9.Name = "Label9"
+        ' 
+        ' Label8
+        ' 
+        resources.ApplyResources(Label8, "Label8")
+        Label8.ForeColor = Color.White
+        Label8.Name = "Label8"
+        ' 
+        ' Label7
+        ' 
+        resources.ApplyResources(Label7, "Label7")
+        Label7.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        Label7.Name = "Label7"
         ' 
         ' Label6
         ' 
         resources.ApplyResources(Label6, "Label6")
         Label6.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
         Label6.Name = "Label6"
+        ' 
+        ' OpenFileDialog1
+        ' 
+        OpenFileDialog1.FileName = "OpenFileDialog1"
+        ' 
+        ' PrintDialog1
+        ' 
+        PrintDialog1.UseEXDialog = True
         ' 
         ' Week8
         ' 
@@ -222,17 +301,29 @@ Partial Class Week8
     Friend WithEvents ImgNext As Button
     Friend WithEvents ImgBack As Button
     Friend WithEvents Panel2 As Panel
-    Friend WithEvents Button1 As Button
-    Friend WithEvents Input As RichTextBox
+    Friend WithEvents ColorDialogBtn As Button
     Friend WithEvents Label3 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents WeekPicture As PictureBox
-    Friend WithEvents RichTextBox1 As RichTextBox
+    Friend WithEvents OutputTxt As RichTextBox
     Friend WithEvents Label4 As Label
     Friend WithEvents Panel3 As Panel
     Friend WithEvents Label5 As Label
     Friend WithEvents RichTextBox2 As RichTextBox
     Friend WithEvents Panel4 As Panel
     Friend WithEvents Label6 As Label
+    Friend WithEvents Label7 As Label
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label10 As Label
+    Friend WithEvents Label9 As Label
+    Friend WithEvents SaveFileDialogBtn As Button
+    Friend WithEvents OpenFileDialogBtn As Button
+    Friend WithEvents FontDialogBtn As Button
+    Friend WithEvents PrintDialog As Button
+    Friend WithEvents ColorDialog1 As ColorDialog
+    Friend WithEvents FontDialog1 As FontDialog
+    Friend WithEvents OpenFileDialog1 As OpenFileDialog
+    Friend WithEvents SaveFileDialog1 As SaveFileDialog
+    Friend WithEvents PrintDialog1 As PrintDialog
 
 End Class

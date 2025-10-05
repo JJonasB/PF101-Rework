@@ -118,116 +118,176 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="Week_3_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide15.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide30.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide16.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide38" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide38.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide5.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide39" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide39.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide40" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide40.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide28.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide24.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_2_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Week_2_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide19.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide12.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide17.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide11.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide15.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide18.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide20.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide2.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_4_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_5_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide16.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_2_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Week_2_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_7_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide21.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_3_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide1.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_3_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide2.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_5_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_5_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide25.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_5_Slide36" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide36.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_4_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide16.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_3_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide19.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide12.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide14.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide33" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide33.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide14.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide19.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide23.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_6_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_3_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide8.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_5_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide26.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_5_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide20.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_4_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_3_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide27.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_3_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide10.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_5_Slide40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide40.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_2_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Week_2_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide28.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide34" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide34.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide27.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide26.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide22.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide28.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide25.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide20.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide26.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide36" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide36.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_2_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Week_2_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide1.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide28.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide44" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide44.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Animation" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Animation.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide12.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide15.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide50.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide18.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide3.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide12.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide38" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide38.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide17.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide9.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide24.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide18.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide19.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide32.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide17.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide14.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide11.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide33" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide33.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide35" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide35.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide31" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide31.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide15.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide30.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide10.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="code" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\code.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_2_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Week_2_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -235,379 +295,523 @@
   <data name="Week_5_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_5_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_2_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Week_2_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide23.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide22.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide31" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide31.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide11.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide27.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide12.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide24.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_2_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Week_2_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_2_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Week_2_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide3.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_7_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide13.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_2_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Week_2_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_3_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide17.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide32.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide7.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide28.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide4.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide25.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide9.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide26.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide24.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide10.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide18.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide22.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide30.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="code" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\code.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide29.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide21.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide29.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide13.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide27.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide25.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide11.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide21.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_6_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide22.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_5_Slide33" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide33.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_4_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide20.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide14.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide31" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide31.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide22.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide6.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide29.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide34" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide34.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide17.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide32.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide18.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide27.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide13.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide10.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide21.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_2_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Week_2_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide15.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide37" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide37.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Animation" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Animation.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide35" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide35.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide30.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide23.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_2_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Week_2_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide26.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide20.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide25.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_3_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide16.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_5_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide13.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_4_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide28.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Week_6_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide10.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide19.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_6_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide11.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_6_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide12.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide13.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide14.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide15.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide16.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide17.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide18.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide19.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide20.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide21.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide22.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide23.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide24.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide25.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide26.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide27.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide28.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide29.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide30.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide31" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide31.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide32.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide33" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide33.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide34" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide34.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide35" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide35.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide36" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide36.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide37" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide37.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide38" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide38.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide39" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide39.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide40" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide40.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide41" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide41.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Week_6_Slide42" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide42.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_5_Slide39" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide39.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_6_Slide43" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide43.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_6_Slide44" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide44.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_5_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide28.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_6_Slide45" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide45.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_4_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide25.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_6_Slide46" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide46.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_3_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide28.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_6_Slide47" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide47.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_6_Slide48" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide48.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_4_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide22.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide20.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide25.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide17.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide14.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide30.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide20.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide13.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide24.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide10.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide27.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide19.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide31" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide31.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Week_6_Slide49" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide49.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Week_6_Slide50" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide50.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Week_3_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide19.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide16.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_2_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Week_2_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_2_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Week_2_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide27.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide15.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide23.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide32.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide21.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide37" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide37.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide4.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide12.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide4.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide30.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide13.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide41" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide41.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide34" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide34.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide21.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide32.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide6.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide15.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide29.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide29.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide35" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide35.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide23.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_2_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Week_2_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide13.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide30.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide29.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide26.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide48" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide48.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide21.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_2_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Week_2_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide11.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide40.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide27.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide22.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide13.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide14.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide11.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide16.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide31" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide31.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide19.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide25.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide7.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide11.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide16.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide24.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide20.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide23.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide42" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide42.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide3.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide12.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide14.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide39" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide39.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide24.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide22.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide21.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide17.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide18.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_2_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Week_2_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide17.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide10.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide26.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide23.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide14.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide26.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide6.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide2.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide1.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide8.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide29.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide15.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide12.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide7.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide37" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide37.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide24.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide18.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_5_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 5_Data Handling_V2\Week_5_Slide10.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide33" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide33.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_7_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 7_Arrays\Week_7_Slide5.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide23.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide38" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide38.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide46" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide46.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_3_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 3_Getting_Started_With_Microsoft_Visual_Basic_NET\Week_3_Slide5.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_4_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 4_Planning Applications and Designing Interfaces\Week_4_Slide18.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide36" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide36.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_6_Slide45" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 6_Coding_with_Variables_Named_Constants_and_Calculations_V2\Week_6_Slide45.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide1.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide2.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide3.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide4.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide5.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide6.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide7.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide8.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide9.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide10" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide10.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide11.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide12.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide13.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide14.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide15.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide16.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide17" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide17.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide18.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide19.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide20" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide20.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide21.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide22.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide23.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide24.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide25.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide26.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide27.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide28.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide29" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide29.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide30" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide30.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide31" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide31.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide32.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide33" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide33.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide34" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide34.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide35" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide35.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide36" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide36.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide37" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide37.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide38" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide38.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide39" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide39.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Week_8_Slide40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Components\PPT\PF101_Week 8_Working_with_Controls_and_Properties\Week_8_Slide40.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

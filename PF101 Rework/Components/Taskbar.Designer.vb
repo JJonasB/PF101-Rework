@@ -39,7 +39,7 @@ Partial Class Taskbar
         MidtermsBtn.Name = "MidtermsBtn"
         MidtermsBtn.Size = New Size(94, 37)
         MidtermsBtn.TabIndex = 0
-        MidtermsBtn.Text = "Midterms"
+        MidtermsBtn.Text = "&Midterms"
         MidtermsBtn.UseVisualStyleBackColor = False
         ' 
         ' FinalsBtn
@@ -53,7 +53,7 @@ Partial Class Taskbar
         FinalsBtn.Name = "FinalsBtn"
         FinalsBtn.Size = New Size(94, 37)
         FinalsBtn.TabIndex = 1
-        FinalsBtn.Text = "Finals"
+        FinalsBtn.Text = "&Finals"
         FinalsBtn.UseVisualStyleBackColor = False
         ' 
         ' AboutMeBtn
@@ -67,7 +67,7 @@ Partial Class Taskbar
         AboutMeBtn.Name = "AboutMeBtn"
         AboutMeBtn.Size = New Size(94, 37)
         AboutMeBtn.TabIndex = 2
-        AboutMeBtn.Text = "About me"
+        AboutMeBtn.Text = "&About me"
         AboutMeBtn.UseVisualStyleBackColor = False
         ' 
         ' ExitBtn
@@ -81,7 +81,7 @@ Partial Class Taskbar
         ExitBtn.Name = "ExitBtn"
         ExitBtn.Size = New Size(94, 37)
         ExitBtn.TabIndex = 3
-        ExitBtn.Text = "Exit"
+        ExitBtn.Text = "&Exit"
         ExitBtn.UseVisualStyleBackColor = False
         ' 
         ' Taskbar
