@@ -26,6 +26,7 @@ Partial Class Taskbar
         FinalsBtn = New Button()
         AboutMeBtn = New Button()
         ExitBtn = New Button()
+        GameBtn = New Button()
         SuspendLayout()
         ' 
         ' MidtermsBtn
@@ -84,6 +85,20 @@ Partial Class Taskbar
         ExitBtn.Text = "&Exit"
         ExitBtn.UseVisualStyleBackColor = False
         ' 
+        ' GameBtn
+        ' 
+        GameBtn.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(255))
+        GameBtn.FlatAppearance.BorderSize = 0
+        GameBtn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(0), CByte(211), CByte(242))
+        GameBtn.FlatStyle = FlatStyle.Flat
+        GameBtn.ForeColor = Color.White
+        GameBtn.Location = New Point(895, 36)
+        GameBtn.Name = "GameBtn"
+        GameBtn.Size = New Size(94, 37)
+        GameBtn.TabIndex = 2
+        GameBtn.Text = "Game"
+        GameBtn.UseVisualStyleBackColor = False
+        ' 
         ' Taskbar
         ' 
         AutoScaleDimensions = New SizeF(120F, 120F)
@@ -91,6 +106,7 @@ Partial Class Taskbar
         BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
         BorderStyle = BorderStyle.FixedSingle
         Controls.Add(ExitBtn)
+        Controls.Add(GameBtn)
         Controls.Add(AboutMeBtn)
         Controls.Add(FinalsBtn)
         Controls.Add(MidtermsBtn)
@@ -103,5 +119,6 @@ Partial Class Taskbar
     Public WithEvents FinalsBtn As Button
     Public WithEvents AboutMeBtn As Button
     Public WithEvents ExitBtn As Button
+    Public WithEvents GameBtn As Button
 
 End Class

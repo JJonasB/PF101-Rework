@@ -1,6 +1,6 @@
 ﻿Module TestModule
     Private MidtermSelectForm As New MidtermSelect
-    'Private FinalsSelectForm As New FinalsSelect
+    Private FinalsSelectForm As New FinalsSelect
 
     Public Sub LoadForm(PanelLoad As Object) '' takes class(object)
         PanelLoad.Dock = DockStyle.Fill
@@ -14,6 +14,10 @@
 
     Sub loadMidterms()
         LoadForm(MidtermSelectForm)
+    End Sub
+
+    Sub loadFinals()
+        LoadForm(FinalsSelectForm)
     End Sub
 
     Sub LoadWeek(DisplayForms As Object)

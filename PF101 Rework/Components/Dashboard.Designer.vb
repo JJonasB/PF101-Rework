@@ -23,7 +23,7 @@ Partial Class Dashboard
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Dashboard))
-        Panel1 = New Panel()
+        Panel1 = New AnimatedPicturePanel()
         FinalsBtn = New Button()
         MidtermBtn = New Button()
         Label1 = New Label()
@@ -33,6 +33,7 @@ Partial Class Dashboard
         ' 
         ' Panel1
         ' 
+        Panel1.AnimationEnabled = True
         Panel1.BackColor = Color.FromArgb(CByte(200), CByte(26), CByte(35), CByte(50))
         resources.ApplyResources(Panel1, "Panel1")
         Panel1.BorderStyle = BorderStyle.FixedSingle
@@ -40,7 +41,12 @@ Partial Class Dashboard
         Panel1.Controls.Add(MidtermBtn)
         Panel1.Controls.Add(Label1)
         Panel1.Controls.Add(WelcomeText)
+        Panel1.DarkenAmount = 128
+        Panel1.Image = My.Resources.Resources.Animation
+        Panel1.ImageLayout = ImageLayout.Stretch
         Panel1.Name = "Panel1"
+        Panel1.ScrollSpeedX = 0
+        Panel1.ScrollSpeedY = 0
         ' 
         ' FinalsBtn
         ' 
@@ -80,7 +86,6 @@ Partial Class Dashboard
         ' 
         resources.ApplyResources(Me, "$this")
         AutoScaleMode = AutoScaleMode.Dpi
-        BackgroundImage = My.Resources.Resources.Animation
         Controls.Add(Panel1)
         DoubleBuffered = True
         Name = "Dashboard"
@@ -89,7 +94,7 @@ Partial Class Dashboard
         ResumeLayout(False)
     End Sub
 
-    Friend WithEvents Panel1 As Panel
+    Friend WithEvents Panel1 As AnimatedPicturePanel
     Friend WithEvents WelcomeText As Label
     Friend WithEvents Label1 As Label
     Public WithEvents FinalsBtn As Button
