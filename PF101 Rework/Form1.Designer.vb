@@ -71,7 +71,8 @@ Partial Class Form1
         ' 
         ' Form1
         ' 
-        AutoScaleMode = AutoScaleMode.Inherit
+        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleMode = AutoScaleMode.Font
         AutoScroll = True
         AutoSize = True
         ClientSize = New Size(1262, 673)
