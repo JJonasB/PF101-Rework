@@ -110,17 +110,20 @@ Public Class FinalProject
     ' For every field in the pnlFields, checks if its actually filled / valid
     Function checker() As Boolean
         For Each obj In pnlFields.Controls
-            If TypeOf obj Is TextBox Then
+            If TypeOf obj Is System.Windows.Forms.TextBox Then
                 If Len(obj.Text) = 0 Then
                     MsgBox("Fill in all text fields.", MsgBoxStyle.Exclamation, "Input Error")
                     obj.Focus()
                     Return False
                 End If
-            ElseIf TypeOf obj Is ComboBox Then
+            ElseIf TypeOf obj Is System.Windows.Forms.ComboBox Then
                 If obj.SelectedIndex = -1 Then
-                    MsgBox("Please select an option from all dropdowns.", MsgBoxStyle.Exclamation, "Input Error")
-                    obj.Focus()
-                    Return False
+                    If obj Is cbStatus And Not cbStatus.Enabled Then
+                        Continue For 'skip check if cbstatus is disabled. Only for new tasks
+                    Else
+                        MsgBox("Please select an option from all dropdowns.", MsgBoxStyle.Exclamation, "Input Error")
+                        obj.Focus()
+                    End If
                 End If
             End If
         Next
