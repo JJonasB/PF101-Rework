@@ -434,7 +434,7 @@ Partial Class CannibalsAndMissionaries
         InstructionsLabel.Name = "InstructionsLabel"
         InstructionsLabel.Size = New Size(1160, 45)
         InstructionsLabel.TabIndex = 4
-        InstructionsLabel.Text = "Click characters to board the boat (max 2), then click Go. Don't let cannibals outnumber missionaries on either side!"
+        InstructionsLabel.Text = "Click characters to board the boat (max 2), then click Go. Don't let devils outnumber angels on either side!"
         InstructionsLabel.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' CannibalsAndMissionaries

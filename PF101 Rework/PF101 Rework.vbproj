@@ -8,16 +8,13 @@
     <UseWindowsForms>true</UseWindowsForms>
     <MyType>WindowsForms</MyType>
     <Platforms>AnyCPU;x64</Platforms>
+	<ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
   </PropertyGroup>
 
   <ItemGroup>
     <Import Include="System.Data" />
     <Import Include="System.Drawing" />
     <Import Include="System.Windows.Forms" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <PackageReference Include="Telerik.SvgIcons" Version="4.5.0" />
   </ItemGroup>
 
   <ItemGroup>
@@ -74,6 +71,10 @@
 
   <ItemGroup>
     <Folder Include="Resources\Weeks\Week 2\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.Odbc" Version="9.0.10" />
   </ItemGroup>
 
 </Project>

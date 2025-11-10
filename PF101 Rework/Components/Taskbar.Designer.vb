@@ -68,7 +68,7 @@ Partial Class Taskbar
         AboutMeBtn.Name = "AboutMeBtn"
         AboutMeBtn.Size = New Size(94, 37)
         AboutMeBtn.TabIndex = 2
-        AboutMeBtn.Text = "&About me"
+        AboutMeBtn.Text = "&Crud"
         AboutMeBtn.UseVisualStyleBackColor = False
         ' 
         ' ExitBtn
@@ -101,7 +101,7 @@ Partial Class Taskbar
         ' 
         ' Taskbar
         ' 
-        AutoScaleDimensions = New SizeF(120.0F, 120.0F)
+        AutoScaleDimensions = New SizeF(120F, 120F)
         AutoScaleMode = AutoScaleMode.Dpi
         BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
         BorderStyle = BorderStyle.FixedSingle

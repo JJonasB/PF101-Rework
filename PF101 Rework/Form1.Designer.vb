@@ -24,6 +24,7 @@ Partial Class Form1
         MainDisplay.BackColor = Color.FromArgb(CByte(18), CByte(88), CByte(108))
         MainDisplay.Dock = DockStyle.Fill
         MainDisplay.Location = New Point(0, 0)
+        MainDisplay.Margin = New Padding(3, 2, 3, 2)
         MainDisplay.Name = "MainDisplay"
         MainDisplay.Orientation = Orientation.Horizontal
         ' 
@@ -35,8 +36,8 @@ Partial Class Form1
         ' 
         MainDisplay.Panel2.AutoScroll = True
         MainDisplay.Panel2.Controls.Add(Dashboard1)
-        MainDisplay.Size = New Size(1262, 673)
-        MainDisplay.SplitterDistance = 108
+        MainDisplay.Size = New Size(1104, 505)
+        MainDisplay.SplitterDistance = 81
         MainDisplay.SplitterWidth = 1
         MainDisplay.TabIndex = 0
         ' 
@@ -46,8 +47,9 @@ Partial Class Form1
         Taskbar1.BorderStyle = BorderStyle.FixedSingle
         Taskbar1.Dock = DockStyle.Fill
         Taskbar1.Location = New Point(0, 0)
+        Taskbar1.Margin = New Padding(2, 2, 2, 2)
         Taskbar1.Name = "Taskbar1"
-        Taskbar1.Size = New Size(1262, 108)
+        Taskbar1.Size = New Size(1104, 81)
         Taskbar1.TabIndex = 0
         ' 
         ' Dashboard1
@@ -56,8 +58,9 @@ Partial Class Form1
         Dashboard1.BackgroundImageLayout = ImageLayout.Stretch
         Dashboard1.Dock = DockStyle.Fill
         Dashboard1.Location = New Point(0, 0)
+        Dashboard1.Margin = New Padding(2, 2, 2, 2)
         Dashboard1.Name = "Dashboard1"
-        Dashboard1.Size = New Size(1262, 564)
+        Dashboard1.Size = New Size(1104, 423)
         Dashboard1.TabIndex = 1
         ' 
         ' WeekTaskbar1
@@ -71,12 +74,13 @@ Partial Class Form1
         ' 
         ' Form1
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         AutoScroll = True
         AutoSize = True
-        ClientSize = New Size(1262, 673)
+        ClientSize = New Size(1104, 505)
         Controls.Add(MainDisplay)
+        Margin = New Padding(3, 2, 3, 2)
         MaximizeBox = False
         MinimizeBox = False
         Name = "Form1"

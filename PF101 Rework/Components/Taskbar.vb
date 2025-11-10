@@ -17,24 +17,34 @@
     End Sub
 
     Private Sub AboutMeBtn_Click(sender As Object, e As EventArgs) Handles AboutMeBtn.Click
-        PlaceHolder()
+        Dim FinalProjectWindow As New FinalProject With {
+        .Text = "To-do List CRUD Application",
+            .ClientSize = New Size(1600, 900),
+            .StartPosition = FormStartPosition.CenterScreen,
+            .FormBorderStyle = FormBorderStyle.FixedSingle,
+            .MaximizeBox = False,
+            .MinimizeBox = True,
+            .AutoScroll = True
+        }
+
+        FinalProjectWindow.Show()
     End Sub
 
     Private Sub GameBtn_Click(sender As Object, e As EventArgs) Handles GameBtn.Click
         'Opens the Cannibals and Missionaries game in a separate window
         Dim gameWindow As New Form With {
-      .Text = "Cannibals and Missionaries - Old School RuneScape Edition",
-     .Size = New Size(1220, 760),
-       .StartPosition = FormStartPosition.CenterScreen,
-.FormBorderStyle = FormBorderStyle.FixedSingle,
-    .MaximizeBox = False,
-         .BackColor = Color.FromArgb(112, 86, 60)
+            .Text = "Cannibals and Missionaries - Old School RuneScape Edition",
+            .Size = New Size(1220, 760),
+            .StartPosition = FormStartPosition.CenterScreen,
+            .FormBorderStyle = FormBorderStyle.FixedSingle,
+            .MaximizeBox = False,
+            .BackColor = Color.FromArgb(112, 86, 60)
       }
 
         ' Create new game instance
         Dim game As New CannibalsAndMissionaries With {
             .Dock = DockStyle.Fill
-        }
+     }
 
         gameWindow.Controls.Add(game)
         gameWindow.Show()
