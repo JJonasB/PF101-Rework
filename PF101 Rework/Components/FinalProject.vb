@@ -58,9 +58,8 @@ Public Class FinalProject
         End If
     End Sub
 
-
     Private Sub btnAdd_Click(sender As Object, e As EventArgs) Handles btnAdd.Click
-        btnToggle(False)
+        btnToggle(False, False)
         cbStatus.Enabled = False 'Adding task and saying your already done? Why?
         dgvTask.Tag = 0
     End Sub
@@ -104,8 +103,6 @@ Public Class FinalProject
             End Try
         End If
     End Sub
-
-
 
     ' For every field in the pnlFields, checks if its actually filled / valid
     Function checker() As Boolean
@@ -220,5 +217,9 @@ Public Class FinalProject
 
     Private Sub btnClose_Click(sender As Object, e As EventArgs) Handles btnClose.Click
         Me.Close()
+    End Sub
+
+    Private Sub tbSearch_TextChanged(sender As Object, e As EventArgs) Handles tbSearch.TextChanged
+        loadDGV("SELECT task_id as taskID, task_name as taskName, description as taskDescription, due_date as taskDueDate, priority as taskPriority, status as taskStatus FROM tasks WHERE task_name LIKE ?", "%" & tbSearch.Text & "%")
     End Sub
 End Class

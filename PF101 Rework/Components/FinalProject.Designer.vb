@@ -25,6 +25,7 @@ Partial Class FinalProject
         Dim DataGridViewCellStyle1 As DataGridViewCellStyle = New DataGridViewCellStyle()
         ParentPnl = New Panel()
         Panel3 = New Panel()
+        tbSearch = New TextBox()
         btnCancel = New Button()
         btnSave = New Button()
         dgvTask = New DataGridView()
@@ -54,6 +55,7 @@ Partial Class FinalProject
         btnAdd = New Button()
         Header = New Panel()
         btnClose = New Button()
+        Label9 = New Label()
         Label1 = New Label()
         ParentPnl.SuspendLayout()
         Panel3.SuspendLayout()
@@ -72,11 +74,12 @@ Partial Class FinalProject
         ParentPnl.Location = New Point(0, 0)
         ParentPnl.Margin = New Padding(4)
         ParentPnl.Name = "ParentPnl"
-        ParentPnl.Size = New Size(1800, 900)
+        ParentPnl.Size = New Size(1582, 853)
         ParentPnl.TabIndex = 0
         ' 
         ' Panel3
         ' 
+        Panel3.Controls.Add(tbSearch)
         Panel3.Controls.Add(btnCancel)
         Panel3.Controls.Add(btnSave)
         Panel3.Controls.Add(dgvTask)
@@ -84,28 +87,41 @@ Partial Class FinalProject
         Panel3.Dock = DockStyle.Fill
         Panel3.Location = New Point(308, 104)
         Panel3.Name = "Panel3"
-        Panel3.Size = New Size(1232, 741)
+        Panel3.Size = New Size(1274, 749)
         Panel3.TabIndex = 2
+        ' 
+        ' tbSearch
+        ' 
+        tbSearch.Location = New Point(941, 21)
+        tbSearch.Name = "tbSearch"
+        tbSearch.Size = New Size(260, 31)
+        tbSearch.TabIndex = 7
         ' 
         ' btnCancel
         ' 
+        btnCancel.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
         btnCancel.Enabled = False
+        btnCancel.FlatAppearance.BorderSize = 0
+        btnCancel.FlatStyle = FlatStyle.Flat
         btnCancel.Location = New Point(989, 687)
         btnCancel.Name = "btnCancel"
         btnCancel.Size = New Size(258, 49)
         btnCancel.TabIndex = 6
         btnCancel.Text = "&Cancel"
-        btnCancel.UseVisualStyleBackColor = True
+        btnCancel.UseVisualStyleBackColor = False
         ' 
         ' btnSave
         ' 
+        btnSave.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
         btnSave.Enabled = False
+        btnSave.FlatAppearance.BorderSize = 0
+        btnSave.FlatStyle = FlatStyle.Flat
         btnSave.Location = New Point(716, 687)
         btnSave.Name = "btnSave"
         btnSave.Size = New Size(258, 49)
         btnSave.TabIndex = 6
         btnSave.Text = "&Save"
-        btnSave.UseVisualStyleBackColor = True
+        btnSave.UseVisualStyleBackColor = False
         ' 
         ' dgvTask
         ' 
@@ -186,7 +202,7 @@ Partial Class FinalProject
         Label2.Font = New Font("Segoe UI Semibold", 16F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label2.Location = New Point(61, 34)
         Label2.Name = "Label2"
-        Label2.Size = New Size(88, 30)
+        Label2.Size = New Size(108, 37)
         Label2.TabIndex = 0
         Label2.Text = "All Task"
         ' 
@@ -200,7 +216,7 @@ Partial Class FinalProject
         Panel2.Dock = DockStyle.Left
         Panel2.Location = New Point(0, 104)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(308, 741)
+        Panel2.Size = New Size(308, 749)
         Panel2.TabIndex = 1
         ' 
         ' pnlFields
@@ -228,7 +244,7 @@ Partial Class FinalProject
         cbStatus.Items.AddRange(New Object() {"Pending", "Done"})
         cbStatus.Location = New Point(15, 488)
         cbStatus.Name = "cbStatus"
-        cbStatus.Size = New Size(258, 27)
+        cbStatus.Size = New Size(286, 33)
         cbStatus.TabIndex = 4
         cbStatus.Text = "Select Status"
         ' 
@@ -237,7 +253,7 @@ Partial Class FinalProject
         Label8.AutoSize = True
         Label8.Location = New Point(15, 460)
         Label8.Name = "Label8"
-        Label8.Size = New Size(50, 20)
+        Label8.Size = New Size(63, 25)
         Label8.TabIndex = 2
         Label8.Text = "Status"
         ' 
@@ -247,7 +263,7 @@ Partial Class FinalProject
         cbPriority.Items.AddRange(New Object() {"Low", "Medium", "High"})
         cbPriority.Location = New Point(15, 408)
         cbPriority.Name = "cbPriority"
-        cbPriority.Size = New Size(258, 27)
+        cbPriority.Size = New Size(286, 33)
         cbPriority.TabIndex = 4
         cbPriority.Text = "Select Priority"
         ' 
@@ -256,7 +272,7 @@ Partial Class FinalProject
         Label7.AutoSize = True
         Label7.Location = New Point(15, 380)
         Label7.Name = "Label7"
-        Label7.Size = New Size(60, 20)
+        Label7.Size = New Size(74, 25)
         Label7.TabIndex = 2
         Label7.Text = "Priority"
         ' 
@@ -265,7 +281,7 @@ Partial Class FinalProject
         dateDueDate.Format = DateTimePickerFormat.Short
         dateDueDate.Location = New Point(15, 330)
         dateDueDate.Name = "dateDueDate"
-        dateDueDate.Size = New Size(258, 27)
+        dateDueDate.Size = New Size(286, 31)
         dateDueDate.TabIndex = 3
         ' 
         ' Label6
@@ -273,7 +289,7 @@ Partial Class FinalProject
         Label6.AutoSize = True
         Label6.Location = New Point(15, 302)
         Label6.Name = "Label6"
-        Label6.Size = New Size(73, 20)
+        Label6.Size = New Size(90, 25)
         Label6.TabIndex = 2
         Label6.Text = "Due Date"
         ' 
@@ -282,7 +298,7 @@ Partial Class FinalProject
         Label5.AutoSize = True
         Label5.Location = New Point(15, 201)
         Label5.Name = "Label5"
-        Label5.Size = New Size(87, 20)
+        Label5.Size = New Size(108, 25)
         Label5.TabIndex = 2
         Label5.Text = "Description"
         ' 
@@ -291,7 +307,7 @@ Partial Class FinalProject
         Label4.AutoSize = True
         Label4.Location = New Point(15, 103)
         Label4.Name = "Label4"
-        Label4.Size = New Size(83, 20)
+        Label4.Size = New Size(100, 25)
         Label4.TabIndex = 2
         Label4.Text = "Task Name"
         ' 
@@ -300,7 +316,7 @@ Partial Class FinalProject
         txtDescription.Location = New Point(15, 229)
         txtDescription.Multiline = True
         txtDescription.Name = "txtDescription"
-        txtDescription.Size = New Size(258, 53)
+        txtDescription.Size = New Size(286, 53)
         txtDescription.TabIndex = 1
         ' 
         ' txtTaskName
@@ -308,7 +324,7 @@ Partial Class FinalProject
         txtTaskName.Location = New Point(15, 131)
         txtTaskName.Multiline = True
         txtTaskName.Name = "txtTaskName"
-        txtTaskName.Size = New Size(258, 53)
+        txtTaskName.Size = New Size(286, 53)
         txtTaskName.TabIndex = 1
         ' 
         ' Label3
@@ -317,55 +333,72 @@ Partial Class FinalProject
         Label3.Font = New Font("Segoe UI Semibold", 16F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label3.Location = New Point(15, 34)
         Label3.Name = "Label3"
-        Label3.Size = New Size(149, 30)
+        Label3.Size = New Size(184, 37)
         Label3.TabIndex = 0
         Label3.Text = "Add/Edit Task"
         ' 
         ' btnClear
         ' 
+        btnClear.BackColor = Color.FromArgb(CByte(201), CByte(181), CByte(156))
         btnClear.Enabled = False
+        btnClear.FlatAppearance.BorderSize = 0
+        btnClear.FlatStyle = FlatStyle.Flat
+        btnClear.Font = New Font("Arial", 10.8F, FontStyle.Bold)
         btnClear.Location = New Point(16, 720)
         btnClear.Name = "btnClear"
-        btnClear.Size = New Size(258, 49)
+        btnClear.Size = New Size(286, 49)
         btnClear.TabIndex = 5
         btnClear.Text = "Clear Fields"
-        btnClear.UseVisualStyleBackColor = True
+        btnClear.UseVisualStyleBackColor = False
         ' 
         ' btnDelete
         ' 
+        btnDelete.BackColor = Color.FromArgb(CByte(255), CByte(87), CByte(91))
+        btnDelete.FlatAppearance.BorderSize = 0
+        btnDelete.FlatStyle = FlatStyle.Flat
+        btnDelete.Font = New Font("Arial", 10.8F, FontStyle.Bold)
         btnDelete.Location = New Point(16, 665)
         btnDelete.Name = "btnDelete"
-        btnDelete.Size = New Size(258, 49)
+        btnDelete.Size = New Size(286, 49)
         btnDelete.TabIndex = 5
         btnDelete.Text = "&Delete Task"
-        btnDelete.UseVisualStyleBackColor = True
+        btnDelete.UseVisualStyleBackColor = False
         ' 
         ' btnUpdate
         ' 
+        btnUpdate.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
+        btnUpdate.FlatAppearance.BorderSize = 0
+        btnUpdate.FlatStyle = FlatStyle.Flat
+        btnUpdate.Font = New Font("Arial", 10.8F, FontStyle.Bold)
         btnUpdate.Location = New Point(16, 610)
         btnUpdate.Name = "btnUpdate"
-        btnUpdate.Size = New Size(258, 49)
+        btnUpdate.Size = New Size(286, 49)
         btnUpdate.TabIndex = 5
         btnUpdate.Text = "&Update Task"
-        btnUpdate.UseVisualStyleBackColor = True
+        btnUpdate.UseVisualStyleBackColor = False
         ' 
         ' btnAdd
         ' 
+        btnAdd.BackColor = Color.FromArgb(CByte(239), CByte(233), CByte(227))
+        btnAdd.FlatAppearance.BorderSize = 0
+        btnAdd.FlatStyle = FlatStyle.Flat
+        btnAdd.Font = New Font("Arial", 10.8F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnAdd.Location = New Point(16, 555)
         btnAdd.Name = "btnAdd"
-        btnAdd.Size = New Size(258, 49)
+        btnAdd.Size = New Size(286, 49)
         btnAdd.TabIndex = 5
         btnAdd.Text = "&Add Task"
-        btnAdd.UseVisualStyleBackColor = True
+        btnAdd.UseVisualStyleBackColor = False
         ' 
         ' Header
         ' 
         Header.Controls.Add(btnClose)
+        Header.Controls.Add(Label9)
         Header.Controls.Add(Label1)
         Header.Dock = DockStyle.Top
         Header.Location = New Point(0, 0)
         Header.Name = "Header"
-        Header.Size = New Size(1540, 104)
+        Header.Size = New Size(1582, 104)
         Header.TabIndex = 0
         ' 
         ' btnClose
@@ -377,20 +410,30 @@ Partial Class FinalProject
         btnClose.Text = "Close"
         btnClose.UseVisualStyleBackColor = True
         ' 
+        ' Label9
+        ' 
+        Label9.AutoSize = True
+        Label9.Font = New Font("Arial", 8F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label9.Location = New Point(39, 25)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(112, 16)
+        Label9.TabIndex = 0
+        Label9.Text = "Made by Jonas"
+        ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Font = New Font("Segoe UI Semibold", 20F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(89, 33)
+        Label1.Font = New Font("Arial", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.Location = New Point(35, 39)
         Label1.Name = "Label1"
-        Label1.Size = New Size(203, 37)
+        Label1.Size = New Size(267, 40)
         Label1.TabIndex = 0
         Label1.Text = "To-do List Crud"
         ' 
         ' FinalProject
         ' 
         AutoScaleMode = AutoScaleMode.None
-        ClientSize = New Size(1540, 845)
+        ClientSize = New Size(1582, 853)
         Controls.Add(ParentPnl)
         Font = New Font("Segoe UI Semibold", 10.8F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Margin = New Padding(0)
@@ -439,5 +482,7 @@ Partial Class FinalProject
     Friend WithEvents Label8 As Label
     Friend WithEvents btnClose As Button
     Friend WithEvents pnlFields As Panel
+    Friend WithEvents Label9 As Label
+    Friend WithEvents tbSearch As TextBox
 
 End Class

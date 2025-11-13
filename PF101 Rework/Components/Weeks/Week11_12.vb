@@ -85,9 +85,9 @@ Public Class Week11_12
         Dim windowMenu As New ToolStripMenuItem("Window")
 
         windowMenu.DropDownItems.AddRange({
-          CreateMenuItem("Cascade", Sub() mdiParent.LayoutMdi(MdiLayout.Cascade)),
-               CreateMenuItem("Tile Horizontal", Sub() mdiParent.LayoutMdi(MdiLayout.TileHorizontal)),
-      CreateMenuItem("Tile Vertical", Sub() mdiParent.LayoutMdi(MdiLayout.TileVertical))
+            CreateMenuItem("Cascade", Sub() mdiParent.LayoutMdi(MdiLayout.Cascade)),
+            CreateMenuItem("Tile Horizontal", Sub() mdiParent.LayoutMdi(MdiLayout.TileHorizontal)),
+            CreateMenuItem("Tile Vertical", Sub() mdiParent.LayoutMdi(MdiLayout.TileVertical))
       })
 
         menuStrip.Items.Add(windowMenu)
@@ -104,10 +104,10 @@ Public Class Week11_12
     Private Sub ShowExistingMDIParent()
         mdiParent.BringToFront()
         DisplayOutput(
-   "MDI Parent already exists!",
+            "MDI Parent already exists!",
             $"Current child windows: {childCount}",
-      "",
-          "Use 'Add MDI Child' to add more windows."
+            "",
+            "Use 'Add MDI Child' to add more windows."
         )
     End Sub
 
@@ -128,8 +128,8 @@ Public Class Week11_12
         childCount += 1
 
         Dim childForm As New Form With {
-      .Text = $"Child Window #{childCount}",
-    .MdiParent = mdiParent,
+            .Text = $"Child Window #{childCount}",
+            .MdiParent = mdiParent,
             .Size = New Size(300, 200),
             .BackColor = Color.FromArgb(26, 35, 50)
         }
@@ -138,14 +138,14 @@ Public Class Week11_12
         childForm.Show()
 
         DisplayOutput(
-          $"✓ Child Window #{childCount} Added!",
-                 "",
-         $"Total MDI Children: {childCount}",
-         "",
-                 "Child Form Properties:",
-                 "• MdiParent = parent form",
-                 "• Arranged via Window menu",
-       "• Independent of other children"
+            $"✓ Child Window #{childCount} Added!",
+            "",
+            $"Total MDI Children: {childCount}",
+            "",
+            "Child Form Properties:",
+            "• MdiParent = parent form",
+            "• Arranged via Window menu",
+            "• Independent of other children"
              )
     End Sub
 
@@ -244,14 +244,14 @@ Public Class Week11_12
 
     Private Sub HandleStrConv(input As String)
         DisplayOutput(
-    "STRCONV - Convert String Case:",
-           "",
-              $"Original: {input}",
-     $"ProperCase: {StrConv(input, VbStrConv.ProperCase)}",
-         $"UpperCase: {StrConv(input, VbStrConv.Uppercase)}",
-     $"LowerCase: {StrConv(input, VbStrConv.Lowercase)}",
-              "",
-    "Method: StrConv(text, conversion)"
+            "STRCONV - Convert String Case:",
+            "",
+            $"Original: {input}",
+            $"ProperCase: {StrConv(input, VbStrConv.ProperCase)}",
+            $"UpperCase: {StrConv(input, VbStrConv.Uppercase)}",
+            $"LowerCase: {StrConv(input, VbStrConv.Lowercase)}",
+            "",
+            "Method: StrConv(text, conversion)"
           )
     End Sub
 
@@ -267,12 +267,12 @@ Public Class Week11_12
         Dim trimmed = input.Trim()
         DisplayOutput(
             "TRIM - Remove Leading/Trailing Spaces:",
-         "",
-    $"Original: '{input}'",
+            "",
+            $"Original: '{input}'",
             $"Result: '{trimmed}'",
-      $"Removed: {input.Length - trimmed.Length} characters",
-   "",
-              "Method: Trim() - Removes spaces from both ends"
+            $"Removed: {input.Length - trimmed.Length} characters",
+            "",
+            "Method: Trim() - Removes spaces from both ends"
           )
     End Sub
 
@@ -280,12 +280,12 @@ Public Class Week11_12
         Dim trimmed = input.TrimEnd()
         DisplayOutput(
          "RTRIM - Remove Trailing Spaces:",
-          "",
-            $"Original: '{input}'",
-          $"Result: '{trimmed}'",
-      $"Removed from end: {input.Length - trimmed.Length} characters",
          "",
-            "Method: RTrim() / .TrimEnd()"
+         $"Original: '{input}'",
+         $"Result: '{trimmed}'",
+         $"Removed from end: {input.Length - trimmed.Length} characters",
+         "",
+         "Method: RTrim() / .TrimEnd()"
         )
     End Sub
 
@@ -303,12 +303,12 @@ Public Class Week11_12
 
     Private Sub HandleCharacterCount(input As String)
         DisplayOutput(
-   "CHARACTER COUNT:",
+            "CHARACTER COUNT:",
             $"Text: {input}",
             $"Length: {input.Length} characters",
             $"Words: {input.Split(" "c).Length}",
-       "",
-        "Method: .Length"
+            "",
+            "Method: .Length"
         )
     End Sub
 
