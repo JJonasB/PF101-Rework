@@ -53,6 +53,57 @@ Namespace My
                 Return defaultInstance
             End Get
         End Property
+        
+        <Global.System.Configuration.ApplicationScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("SELECT task_id as taskID, task_name as taskName, description as taskDescription, "& _ 
+            "due_date as taskDueDate, priority as taskPriority, status as taskStatus FROM tas"& _ 
+            "ks")>  _
+        Public ReadOnly Property queryDisplay() As String
+            Get
+                Return CType(Me("queryDisplay"),String)
+            End Get
+        End Property
+        
+        <Global.System.Configuration.ApplicationScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("INSERT INTO tasks (task_name, description, due_date, priority) VALUES (?, ?, ?, ?"& _ 
+            ")")>  _
+        Public ReadOnly Property queryCreate() As String
+            Get
+                Return CType(Me("queryCreate"),String)
+            End Get
+        End Property
+        
+        <Global.System.Configuration.ApplicationScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("UPDATE tasks SET task_name = ?, description = ?, due_date = ?, priority = ?, stat"& _ 
+            "us = ? WHERE task_id = ?")>  _
+        Public ReadOnly Property queryUpdate() As String
+            Get
+                Return CType(Me("queryUpdate"),String)
+            End Get
+        End Property
+        
+        <Global.System.Configuration.ApplicationScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("SELECT * FROM tasks WHERE task_id = ?")>  _
+        Public ReadOnly Property querySelectById() As String
+            Get
+                Return CType(Me("querySelectById"),String)
+            End Get
+        End Property
+        
+        <Global.System.Configuration.ApplicationScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("""SELECT task_id as taskID, task_name as taskName, description as taskDescription,"& _ 
+            " due_date as taskDueDate, priority as taskPriority, status as taskStatus FROM ta"& _ 
+            "sks WHERE task_name LIKE ?"", ""%"" & tbSearch.Text & ""%""")>  _
+        Public ReadOnly Property querySearch() As String
+            Get
+                Return CType(Me("querySearch"),String)
+            End Get
+        End Property
     End Class
 End Namespace
 

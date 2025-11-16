@@ -4,7 +4,7 @@ Imports System.Windows.Forms.VisualStyles.VisualStyleElement
 Public Class FinalProject
 
     Private Sub FinalProject_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        loadDGV("SELECT task_id as taskID, task_name as taskName, description as taskDescription, due_date as taskDueDate, priority as taskPriority, status as taskStatus FROM tasks")
+        loadDGV(My.Settings.queryDisplay)
     End Sub
     ''Clear Fields
     Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
@@ -73,7 +73,7 @@ Public Class FinalProject
                 dbConnect()
 
                 If Val(dgvTask.Tag) = 0 Then
-                    sql = "INSERT INTO tasks (task_name, description, due_date, priority) VALUES (?, ?, ?, ?)"
+                    sql = My.Settings.queryCreate
                     cmd = New OdbcCommand(sql, conn)
                     cmd.Parameters.AddWithValue("@task_name", txtTaskName.Text)
                     cmd.Parameters.AddWithValue("@description", txtDescription.Text)
@@ -81,7 +81,7 @@ Public Class FinalProject
                     cmd.Parameters.AddWithValue("@priority", cbPriority.SelectedItem.ToString())
                     'cmd.Parameters.AddWithValue("@status", cbStatus.SelectedItem.ToString()) If adding task supposedly you haven't done it.
                 Else
-                    sql = "UPDATE tasks SET task_name = ?, description = ?, due_date = ?, priority = ?, status = ? WHERE task_id = ?"
+                    sql = My.Settings.queryUpdate
                     cmd = New OdbcCommand(sql, conn)
                     cmd.Parameters.AddWithValue("@task_name", txtTaskName.Text)
                     cmd.Parameters.AddWithValue("@description", txtDescription.Text)
@@ -94,7 +94,7 @@ Public Class FinalProject
                 cmd.ExecuteNonQuery()
                 cleaner()
                 btnToggle(True)
-                loadDGV("SELECT task_id as taskID, task_name As taskName, description As taskDescription, due_date As taskDueDate, priority As taskPriority, Status As taskStatus FROM tasks")
+                loadDGV(My.Settings.queryDisplay)
             Catch ex As Exception
                 MsgBox(ex.Message, MsgBoxStyle.Critical, "Error")
             Finally
@@ -163,7 +163,7 @@ Public Class FinalProject
                 btnToggle(False, False)
                 Try
                     dbConnect()
-                    Dim sql As String = "SELECT * FROM tasks WHERE task_id = ?"
+                    Dim sql As String = My.Settings.querySelectById
                     Dim cmd As OdbcCommand = New OdbcCommand(sql, conn)
                     cmd.Parameters.AddWithValue("@task_id", Val(dgvTask.Tag))
                     Dim da As OdbcDataAdapter = New OdbcDataAdapter
@@ -203,7 +203,7 @@ Public Class FinalProject
                     cmd.Parameters.AddWithValue("@task_id", Val(dgvTask.Tag))
 
                     cmd.ExecuteNonQuery()
-                    loadDGV("SELECT task_id as taskID, task_name as taskName, description as taskDescription, due_date as taskDueDate, priority as taskPriority, status as taskStatus FROM tasks")
+                    loadDGV(My.Settings.queryDisplay)
                     dgvTask.Tag = 0 'reset
                 Catch ex As Exception
                     MsgBox(ex.Message, MsgBoxStyle.Critical, "Delete Error")
@@ -220,6 +220,6 @@ Public Class FinalProject
     End Sub
 
     Private Sub tbSearch_TextChanged(sender As Object, e As EventArgs) Handles tbSearch.TextChanged
-        loadDGV("SELECT task_id as taskID, task_name as taskName, description as taskDescription, due_date as taskDueDate, priority as taskPriority, status as taskStatus FROM tasks WHERE task_name LIKE ?", "%" & tbSearch.Text & "%")
+        loadDGV(My.Settings.querySearch)
     End Sub
 End Class

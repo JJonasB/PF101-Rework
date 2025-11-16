@@ -23,8 +23,10 @@ Partial Class FinalProject
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Dim DataGridViewCellStyle1 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FinalProject))
         ParentPnl = New Panel()
         Panel3 = New Panel()
+        Label10 = New Label()
         tbSearch = New TextBox()
         btnCancel = New Button()
         btnSave = New Button()
@@ -79,6 +81,7 @@ Partial Class FinalProject
         ' 
         ' Panel3
         ' 
+        Panel3.Controls.Add(Label10)
         Panel3.Controls.Add(tbSearch)
         Panel3.Controls.Add(btnCancel)
         Panel3.Controls.Add(btnSave)
@@ -89,6 +92,15 @@ Partial Class FinalProject
         Panel3.Name = "Panel3"
         Panel3.Size = New Size(1274, 749)
         Panel3.TabIndex = 2
+        ' 
+        ' Label10
+        ' 
+        Label10.AutoSize = True
+        Label10.Location = New Point(815, 24)
+        Label10.Name = "Label10"
+        Label10.Size = New Size(117, 25)
+        Label10.TabIndex = 8
+        Label10.Text = "Search name"
         ' 
         ' tbSearch
         ' 
@@ -108,6 +120,7 @@ Partial Class FinalProject
         btnCancel.Size = New Size(258, 49)
         btnCancel.TabIndex = 6
         btnCancel.Text = "&Cancel"
+        btnCancel.TextImageRelation = TextImageRelation.ImageBeforeText
         btnCancel.UseVisualStyleBackColor = False
         ' 
         ' btnSave
@@ -121,6 +134,7 @@ Partial Class FinalProject
         btnSave.Size = New Size(258, 49)
         btnSave.TabIndex = 6
         btnSave.Text = "&Save"
+        btnSave.TextImageRelation = TextImageRelation.ImageBeforeText
         btnSave.UseVisualStyleBackColor = False
         ' 
         ' dgvTask
@@ -349,6 +363,7 @@ Partial Class FinalProject
         btnClear.Size = New Size(286, 49)
         btnClear.TabIndex = 5
         btnClear.Text = "Clear Fields"
+        btnClear.TextImageRelation = TextImageRelation.ImageBeforeText
         btnClear.UseVisualStyleBackColor = False
         ' 
         ' btnDelete
@@ -357,11 +372,13 @@ Partial Class FinalProject
         btnDelete.FlatAppearance.BorderSize = 0
         btnDelete.FlatStyle = FlatStyle.Flat
         btnDelete.Font = New Font("Arial", 10.8F, FontStyle.Bold)
+        btnDelete.Image = CType(resources.GetObject("btnDelete.Image"), Image)
         btnDelete.Location = New Point(16, 665)
         btnDelete.Name = "btnDelete"
         btnDelete.Size = New Size(286, 49)
         btnDelete.TabIndex = 5
         btnDelete.Text = "&Delete Task"
+        btnDelete.TextImageRelation = TextImageRelation.ImageBeforeText
         btnDelete.UseVisualStyleBackColor = False
         ' 
         ' btnUpdate
@@ -370,11 +387,13 @@ Partial Class FinalProject
         btnUpdate.FlatAppearance.BorderSize = 0
         btnUpdate.FlatStyle = FlatStyle.Flat
         btnUpdate.Font = New Font("Arial", 10.8F, FontStyle.Bold)
+        btnUpdate.Image = CType(resources.GetObject("btnUpdate.Image"), Image)
         btnUpdate.Location = New Point(16, 610)
         btnUpdate.Name = "btnUpdate"
         btnUpdate.Size = New Size(286, 49)
         btnUpdate.TabIndex = 5
         btnUpdate.Text = "&Update Task"
+        btnUpdate.TextImageRelation = TextImageRelation.ImageBeforeText
         btnUpdate.UseVisualStyleBackColor = False
         ' 
         ' btnAdd
@@ -383,11 +402,13 @@ Partial Class FinalProject
         btnAdd.FlatAppearance.BorderSize = 0
         btnAdd.FlatStyle = FlatStyle.Flat
         btnAdd.Font = New Font("Arial", 10.8F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnAdd.Image = CType(resources.GetObject("btnAdd.Image"), Image)
         btnAdd.Location = New Point(16, 555)
         btnAdd.Name = "btnAdd"
         btnAdd.Size = New Size(286, 49)
         btnAdd.TabIndex = 5
         btnAdd.Text = "&Add Task"
+        btnAdd.TextImageRelation = TextImageRelation.ImageBeforeText
         btnAdd.UseVisualStyleBackColor = False
         ' 
         ' Header
@@ -484,5 +505,6 @@ Partial Class FinalProject
     Friend WithEvents pnlFields As Panel
     Friend WithEvents Label9 As Label
     Friend WithEvents tbSearch As TextBox
+    Friend WithEvents Label10 As Label
 
 End Class
