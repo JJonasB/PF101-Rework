@@ -69,6 +69,7 @@ Partial Class FinalProject
         ' 
         ' ParentPnl
         ' 
+        ParentPnl.BackColor = Color.FromArgb(CByte(240), CByte(242), CByte(245))
         ParentPnl.Controls.Add(Panel3)
         ParentPnl.Controls.Add(Panel2)
         ParentPnl.Controls.Add(Header)
@@ -81,6 +82,7 @@ Partial Class FinalProject
         ' 
         ' Panel3
         ' 
+        Panel3.BackColor = Color.White
         Panel3.Controls.Add(Label10)
         Panel3.Controls.Add(tbSearch)
         Panel3.Controls.Add(btnCancel)
@@ -96,6 +98,7 @@ Partial Class FinalProject
         ' Label10
         ' 
         Label10.AutoSize = True
+        Label10.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Label10.Location = New Point(815, 24)
         Label10.Name = "Label10"
         Label10.Size = New Size(117, 25)
@@ -104,6 +107,9 @@ Partial Class FinalProject
         ' 
         ' tbSearch
         ' 
+        tbSearch.BackColor = Color.White
+        tbSearch.BorderStyle = BorderStyle.FixedSingle
+        tbSearch.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         tbSearch.Location = New Point(941, 21)
         tbSearch.Name = "tbSearch"
         tbSearch.Size = New Size(260, 31)
@@ -111,10 +117,11 @@ Partial Class FinalProject
         ' 
         ' btnCancel
         ' 
-        btnCancel.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
+        btnCancel.BackColor = Color.FromArgb(CByte(149), CByte(165), CByte(166))
         btnCancel.Enabled = False
         btnCancel.FlatAppearance.BorderSize = 0
         btnCancel.FlatStyle = FlatStyle.Flat
+        btnCancel.ForeColor = Color.White
         btnCancel.Location = New Point(989, 687)
         btnCancel.Name = "btnCancel"
         btnCancel.Size = New Size(258, 49)
@@ -125,10 +132,11 @@ Partial Class FinalProject
         ' 
         ' btnSave
         ' 
-        btnSave.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        btnSave.BackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
         btnSave.Enabled = False
         btnSave.FlatAppearance.BorderSize = 0
         btnSave.FlatStyle = FlatStyle.Flat
+        btnSave.ForeColor = Color.White
         btnSave.Location = New Point(716, 687)
         btnSave.Name = "btnSave"
         btnSave.Size = New Size(258, 49)
@@ -142,10 +150,11 @@ Partial Class FinalProject
         dgvTask.AllowUserToAddRows = False
         dgvTask.AllowUserToDeleteRows = False
         dgvTask.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
-        dgvTask.BackgroundColor = SystemColors.ButtonFace
+        dgvTask.BackgroundColor = Color.FromArgb(CByte(236), CByte(240), CByte(241))
+        dgvTask.BorderStyle = BorderStyle.None
         dgvTask.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvTask.Columns.AddRange(New DataGridViewColumn() {taskID, taskName, taskDescription, taskDueDate, taskPriority, taskStatus})
-        dgvTask.GridColor = Color.Gainsboro
+        dgvTask.GridColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
         dgvTask.Location = New Point(61, 74)
         dgvTask.Name = "dgvTask"
         dgvTask.ReadOnly = True
@@ -214,6 +223,7 @@ Partial Class FinalProject
         ' 
         Label2.AutoSize = True
         Label2.Font = New Font("Segoe UI Semibold", 16F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label2.ForeColor = Color.FromArgb(CByte(44), CByte(62), CByte(80))
         Label2.Location = New Point(61, 34)
         Label2.Name = "Label2"
         Label2.Size = New Size(108, 37)
@@ -222,6 +232,7 @@ Partial Class FinalProject
         ' 
         ' Panel2
         ' 
+        Panel2.BackColor = Color.FromArgb(CByte(236), CByte(240), CByte(241))
         Panel2.Controls.Add(pnlFields)
         Panel2.Controls.Add(btnClear)
         Panel2.Controls.Add(btnDelete)
@@ -235,6 +246,7 @@ Partial Class FinalProject
         ' 
         ' pnlFields
         ' 
+        pnlFields.BackColor = Color.FromArgb(CByte(236), CByte(240), CByte(241))
         pnlFields.Controls.Add(cbStatus)
         pnlFields.Controls.Add(Label8)
         pnlFields.Controls.Add(cbPriority)
@@ -254,6 +266,9 @@ Partial Class FinalProject
         ' 
         ' cbStatus
         ' 
+        cbStatus.BackColor = Color.White
+        cbStatus.FlatStyle = FlatStyle.Flat
+        cbStatus.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         cbStatus.FormattingEnabled = True
         cbStatus.Items.AddRange(New Object() {"Pending", "Done"})
         cbStatus.Location = New Point(15, 488)
@@ -265,6 +280,7 @@ Partial Class FinalProject
         ' Label8
         ' 
         Label8.AutoSize = True
+        Label8.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Label8.Location = New Point(15, 460)
         Label8.Name = "Label8"
         Label8.Size = New Size(63, 25)
@@ -273,6 +289,9 @@ Partial Class FinalProject
         ' 
         ' cbPriority
         ' 
+        cbPriority.BackColor = Color.White
+        cbPriority.FlatStyle = FlatStyle.Flat
+        cbPriority.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         cbPriority.FormattingEnabled = True
         cbPriority.Items.AddRange(New Object() {"Low", "Medium", "High"})
         cbPriority.Location = New Point(15, 408)
@@ -284,6 +303,7 @@ Partial Class FinalProject
         ' Label7
         ' 
         Label7.AutoSize = True
+        Label7.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Label7.Location = New Point(15, 380)
         Label7.Name = "Label7"
         Label7.Size = New Size(74, 25)
@@ -292,6 +312,8 @@ Partial Class FinalProject
         ' 
         ' dateDueDate
         ' 
+        dateDueDate.CalendarForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
+        dateDueDate.CalendarMonthBackground = Color.White
         dateDueDate.Format = DateTimePickerFormat.Short
         dateDueDate.Location = New Point(15, 330)
         dateDueDate.Name = "dateDueDate"
@@ -301,6 +323,7 @@ Partial Class FinalProject
         ' Label6
         ' 
         Label6.AutoSize = True
+        Label6.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Label6.Location = New Point(15, 302)
         Label6.Name = "Label6"
         Label6.Size = New Size(90, 25)
@@ -310,6 +333,7 @@ Partial Class FinalProject
         ' Label5
         ' 
         Label5.AutoSize = True
+        Label5.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Label5.Location = New Point(15, 201)
         Label5.Name = "Label5"
         Label5.Size = New Size(108, 25)
@@ -319,6 +343,7 @@ Partial Class FinalProject
         ' Label4
         ' 
         Label4.AutoSize = True
+        Label4.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Label4.Location = New Point(15, 103)
         Label4.Name = "Label4"
         Label4.Size = New Size(100, 25)
@@ -327,6 +352,9 @@ Partial Class FinalProject
         ' 
         ' txtDescription
         ' 
+        txtDescription.BackColor = Color.White
+        txtDescription.BorderStyle = BorderStyle.FixedSingle
+        txtDescription.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         txtDescription.Location = New Point(15, 229)
         txtDescription.Multiline = True
         txtDescription.Name = "txtDescription"
@@ -335,6 +363,9 @@ Partial Class FinalProject
         ' 
         ' txtTaskName
         ' 
+        txtTaskName.BackColor = Color.White
+        txtTaskName.BorderStyle = BorderStyle.FixedSingle
+        txtTaskName.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         txtTaskName.Location = New Point(15, 131)
         txtTaskName.Multiline = True
         txtTaskName.Name = "txtTaskName"
@@ -345,6 +376,7 @@ Partial Class FinalProject
         ' 
         Label3.AutoSize = True
         Label3.Font = New Font("Segoe UI Semibold", 16F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label3.ForeColor = Color.FromArgb(CByte(44), CByte(62), CByte(80))
         Label3.Location = New Point(15, 34)
         Label3.Name = "Label3"
         Label3.Size = New Size(184, 37)
@@ -353,11 +385,12 @@ Partial Class FinalProject
         ' 
         ' btnClear
         ' 
-        btnClear.BackColor = Color.FromArgb(CByte(201), CByte(181), CByte(156))
+        btnClear.BackColor = Color.FromArgb(CByte(127), CByte(140), CByte(141))
         btnClear.Enabled = False
         btnClear.FlatAppearance.BorderSize = 0
         btnClear.FlatStyle = FlatStyle.Flat
         btnClear.Font = New Font("Arial", 10.8F, FontStyle.Bold)
+        btnClear.ForeColor = Color.White
         btnClear.Location = New Point(16, 720)
         btnClear.Name = "btnClear"
         btnClear.Size = New Size(286, 49)
@@ -368,10 +401,11 @@ Partial Class FinalProject
         ' 
         ' btnDelete
         ' 
-        btnDelete.BackColor = Color.FromArgb(CByte(255), CByte(87), CByte(91))
+        btnDelete.BackColor = Color.FromArgb(CByte(231), CByte(76), CByte(60))
         btnDelete.FlatAppearance.BorderSize = 0
         btnDelete.FlatStyle = FlatStyle.Flat
         btnDelete.Font = New Font("Arial", 10.8F, FontStyle.Bold)
+        btnDelete.ForeColor = Color.White
         btnDelete.Image = CType(resources.GetObject("btnDelete.Image"), Image)
         btnDelete.Location = New Point(16, 665)
         btnDelete.Name = "btnDelete"
@@ -383,10 +417,11 @@ Partial Class FinalProject
         ' 
         ' btnUpdate
         ' 
-        btnUpdate.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
+        btnUpdate.BackColor = Color.FromArgb(CByte(243), CByte(156), CByte(18))
         btnUpdate.FlatAppearance.BorderSize = 0
         btnUpdate.FlatStyle = FlatStyle.Flat
         btnUpdate.Font = New Font("Arial", 10.8F, FontStyle.Bold)
+        btnUpdate.ForeColor = Color.White
         btnUpdate.Image = CType(resources.GetObject("btnUpdate.Image"), Image)
         btnUpdate.Location = New Point(16, 610)
         btnUpdate.Name = "btnUpdate"
@@ -398,10 +433,11 @@ Partial Class FinalProject
         ' 
         ' btnAdd
         ' 
-        btnAdd.BackColor = Color.FromArgb(CByte(239), CByte(233), CByte(227))
+        btnAdd.BackColor = Color.FromArgb(CByte(39), CByte(174), CByte(96))
         btnAdd.FlatAppearance.BorderSize = 0
         btnAdd.FlatStyle = FlatStyle.Flat
         btnAdd.Font = New Font("Arial", 10.8F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnAdd.ForeColor = Color.White
         btnAdd.Image = CType(resources.GetObject("btnAdd.Image"), Image)
         btnAdd.Location = New Point(16, 555)
         btnAdd.Name = "btnAdd"
@@ -413,6 +449,7 @@ Partial Class FinalProject
         ' 
         ' Header
         ' 
+        Header.BackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Header.Controls.Add(btnClose)
         Header.Controls.Add(Label9)
         Header.Controls.Add(Label1)
@@ -424,17 +461,22 @@ Partial Class FinalProject
         ' 
         ' btnClose
         ' 
+        btnClose.BackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
+        btnClose.FlatAppearance.BorderSize = 0
+        btnClose.FlatStyle = FlatStyle.Flat
+        btnClose.ForeColor = Color.White
         btnClose.Location = New Point(1297, 30)
         btnClose.Name = "btnClose"
         btnClose.Size = New Size(258, 49)
         btnClose.TabIndex = 7
         btnClose.Text = "Close"
-        btnClose.UseVisualStyleBackColor = True
+        btnClose.UseVisualStyleBackColor = False
         ' 
         ' Label9
         ' 
         Label9.AutoSize = True
         Label9.Font = New Font("Arial", 8F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label9.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
         Label9.Location = New Point(39, 25)
         Label9.Name = "Label9"
         Label9.Size = New Size(112, 16)
@@ -445,6 +487,7 @@ Partial Class FinalProject
         ' 
         Label1.AutoSize = True
         Label1.Font = New Font("Arial", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.ForeColor = Color.White
         Label1.Location = New Point(35, 39)
         Label1.Name = "Label1"
         Label1.Size = New Size(267, 40)

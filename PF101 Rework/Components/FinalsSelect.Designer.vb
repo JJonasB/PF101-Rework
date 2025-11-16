@@ -55,7 +55,7 @@ Partial Class FinalsSelect
         ' 
         ' PictureBox10
         ' 
-        PictureBox10.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        PictureBox10.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
         PictureBox10.Enabled = False
         PictureBox10.Image = My.Resources.Resources.code
         PictureBox10.Location = New Point(313, 158)
@@ -66,7 +66,7 @@ Partial Class FinalsSelect
         ' 
         ' PictureBox11
         ' 
-        PictureBox11.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        PictureBox11.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
         PictureBox11.Enabled = False
         PictureBox11.Image = My.Resources.Resources.code
         PictureBox11.Location = New Point(726, 158)
@@ -77,7 +77,7 @@ Partial Class FinalsSelect
         ' 
         ' PictureBox13
         ' 
-        PictureBox13.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        PictureBox13.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
         PictureBox13.Enabled = False
         PictureBox13.Image = My.Resources.Resources.code
         PictureBox13.Location = New Point(94, 347)
@@ -88,7 +88,7 @@ Partial Class FinalsSelect
         ' 
         ' PictureBox14
         ' 
-        PictureBox14.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        PictureBox14.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
         PictureBox14.Enabled = False
         PictureBox14.Image = My.Resources.Resources.code
         PictureBox14.Location = New Point(514, 351)
@@ -99,7 +99,7 @@ Partial Class FinalsSelect
         ' 
         ' PictureBox16
         ' 
-        PictureBox16.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
+        PictureBox16.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
         PictureBox16.Enabled = False
         PictureBox16.Image = My.Resources.Resources.code
         PictureBox16.Location = New Point(936, 347)
@@ -111,8 +111,8 @@ Partial Class FinalsSelect
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label4.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label4.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label4.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
         Label4.Location = New Point(313, 231)
         Label4.MaximumSize = New Size(247, 0)
         Label4.Name = "Label4"
@@ -123,44 +123,44 @@ Partial Class FinalsSelect
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label3.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label3.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label3.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label3.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label3.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label3.Location = New Point(309, 203)
         Label3.Name = "Label3"
-        Label3.Size = New Size(87, 28)
+        Label3.Size = New Size(93, 28)
         Label3.TabIndex = 4
         Label3.Text = "Week 10"
         ' 
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label5.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label5.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label5.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label5.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label5.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label5.Location = New Point(717, 203)
         Label5.Name = "Label5"
-        Label5.Size = New Size(127, 28)
+        Label5.Size = New Size(133, 28)
         Label5.TabIndex = 4
         Label5.Text = "Week 11 - 12"
         ' 
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label6.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label6.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label6.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label6.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label6.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label6.Location = New Point(94, 397)
         Label6.Name = "Label6"
-        Label6.Size = New Size(87, 28)
+        Label6.Size = New Size(93, 28)
         Label6.TabIndex = 4
         Label6.Text = "Week 13"
         ' 
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label7.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label7.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label7.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
         Label7.Location = New Point(717, 231)
         Label7.MaximumSize = New Size(247, 0)
         Label7.Name = "Label7"
@@ -171,8 +171,8 @@ Partial Class FinalsSelect
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label8.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label8.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label8.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
         Label8.Location = New Point(94, 425)
         Label8.MaximumSize = New Size(247, 0)
         Label8.Name = "Label8"
@@ -183,32 +183,32 @@ Partial Class FinalsSelect
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label9.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label9.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label9.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label9.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label9.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label9.Location = New Point(510, 401)
         Label9.Name = "Label9"
-        Label9.Size = New Size(127, 28)
+        Label9.Size = New Size(133, 28)
         Label9.TabIndex = 4
         Label9.Text = "Week 14 - 15"
         ' 
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label11.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label11.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label11.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label11.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label11.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label11.Location = New Point(927, 397)
         Label11.Name = "Label11"
-        Label11.Size = New Size(87, 28)
+        Label11.Size = New Size(93, 28)
         Label11.TabIndex = 4
         Label11.Text = "Week 16"
         ' 
         ' Label13
         ' 
         Label13.AutoSize = True
-        Label13.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label13.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label13.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label13.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
         Label13.Location = New Point(510, 429)
         Label13.MaximumSize = New Size(247, 0)
         Label13.Name = "Label13"
@@ -219,8 +219,8 @@ Partial Class FinalsSelect
         ' Label15
         ' 
         Label15.AutoSize = True
-        Label15.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Label15.ForeColor = Color.FromArgb(CByte(0), CByte(211), CByte(243))
+        Label15.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Label15.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
         Label15.Location = New Point(927, 425)
         Label15.MaximumSize = New Size(247, 0)
         Label15.Name = "Label15"
@@ -230,6 +230,7 @@ Partial Class FinalsSelect
         ' 
         ' BackgroundPanel
         ' 
+        BackgroundPanel.BackColor = Color.FromArgb(CByte(32), CByte(35), CByte(42))
         BackgroundPanel.Controls.Add(Label15)
         BackgroundPanel.Controls.Add(Label4)
         BackgroundPanel.Controls.Add(Label13)
@@ -260,8 +261,11 @@ Partial Class FinalsSelect
         ' 
         ' Week16Btn
         ' 
-        Week16Btn.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Week16Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(18), CByte(88), CByte(108))
+        Week16Btn.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Week16Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
+        Week16Btn.FlatAppearance.BorderSize = 2
+        Week16Btn.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
+        Week16Btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Week16Btn.FlatStyle = FlatStyle.Flat
         Week16Btn.Location = New Point(918, 331)
         Week16Btn.Name = "Week16Btn"
@@ -271,8 +275,11 @@ Partial Class FinalsSelect
         ' 
         ' Week13Btn
         ' 
-        Week13Btn.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Week13Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(18), CByte(88), CByte(108))
+        Week13Btn.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Week13Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
+        Week13Btn.FlatAppearance.BorderSize = 2
+        Week13Btn.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
+        Week13Btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Week13Btn.FlatStyle = FlatStyle.Flat
         Week13Btn.Location = New Point(85, 331)
         Week13Btn.Name = "Week13Btn"
@@ -282,8 +289,11 @@ Partial Class FinalsSelect
         ' 
         ' Week14_15Btn
         ' 
-        Week14_15Btn.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Week14_15Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(18), CByte(88), CByte(108))
+        Week14_15Btn.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Week14_15Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
+        Week14_15Btn.FlatAppearance.BorderSize = 2
+        Week14_15Btn.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
+        Week14_15Btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Week14_15Btn.FlatStyle = FlatStyle.Flat
         Week14_15Btn.Location = New Point(501, 335)
         Week14_15Btn.Name = "Week14_15Btn"
@@ -293,8 +303,11 @@ Partial Class FinalsSelect
         ' 
         ' Week11_12Btn
         ' 
-        Week11_12Btn.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Week11_12Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(18), CByte(88), CByte(108))
+        Week11_12Btn.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Week11_12Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
+        Week11_12Btn.FlatAppearance.BorderSize = 2
+        Week11_12Btn.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
+        Week11_12Btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Week11_12Btn.FlatStyle = FlatStyle.Flat
         Week11_12Btn.Location = New Point(708, 141)
         Week11_12Btn.Name = "Week11_12Btn"
@@ -304,8 +317,11 @@ Partial Class FinalsSelect
         ' 
         ' Week10Btn
         ' 
-        Week10Btn.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        Week10Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(18), CByte(88), CByte(108))
+        Week10Btn.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
+        Week10Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
+        Week10Btn.FlatAppearance.BorderSize = 2
+        Week10Btn.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
+        Week10Btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
         Week10Btn.FlatStyle = FlatStyle.Flat
         Week10Btn.Location = New Point(300, 141)
         Week10Btn.Name = "Week10Btn"
@@ -316,7 +332,7 @@ Partial Class FinalsSelect
         ' FinalsDescLbl
         ' 
         FinalsDescLbl.AutoSize = True
-        FinalsDescLbl.ForeColor = Color.FromArgb(CByte(63), CByte(171), CByte(180))
+        FinalsDescLbl.ForeColor = Color.FromArgb(CByte(149), CByte(165), CByte(166))
         FinalsDescLbl.Location = New Point(94, 87)
         FinalsDescLbl.Name = "FinalsDescLbl"
         FinalsDescLbl.Size = New Size(87, 20)
@@ -326,11 +342,11 @@ Partial Class FinalsSelect
         ' FinalsLbl
         ' 
         FinalsLbl.AutoSize = True
-        FinalsLbl.Font = New Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        FinalsLbl.ForeColor = Color.FromArgb(CByte(34), CByte(211), CByte(238))
+        FinalsLbl.Font = New Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        FinalsLbl.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         FinalsLbl.Location = New Point(85, 49)
         FinalsLbl.Name = "FinalsLbl"
-        FinalsLbl.Size = New Size(87, 38)
+        FinalsLbl.Size = New Size(96, 38)
         FinalsLbl.TabIndex = 0
         FinalsLbl.Text = "Finals"
         ' 
@@ -338,7 +354,7 @@ Partial Class FinalsSelect
         ' 
         AutoScaleDimensions = New SizeF(120F, 120F)
         AutoScaleMode = AutoScaleMode.Dpi
-        BackColor = Color.FromArgb(CByte(16), CByte(23), CByte(41))
+        BackColor = Color.FromArgb(CByte(32), CByte(35), CByte(42))
         Controls.Add(BackgroundPanel)
         Name = "FinalsSelect"
         Size = New Size(1262, 564)
