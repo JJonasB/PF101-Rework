@@ -104,6 +104,15 @@ Namespace My
                 Return CType(Me("querySearch"),String)
             End Get
         End Property
+        
+        <Global.System.Configuration.ApplicationScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("DELETE FROM tasks WHERE task_id = ?")>  _
+        Public ReadOnly Property queryDelete() As String
+            Get
+                Return CType(Me("queryDelete"),String)
+            End Get
+        End Property
     End Class
 End Namespace
 

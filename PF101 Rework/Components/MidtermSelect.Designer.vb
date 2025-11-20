@@ -71,7 +71,6 @@ Partial Class MidtermSelect
         ' CodeIcon
         ' 
         CodeIcon.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        CodeIcon.Enabled = False
         CodeIcon.Image = My.Resources.Resources.code
         CodeIcon.Location = New Point(94, 158)
         CodeIcon.Name = "CodeIcon"
@@ -82,7 +81,6 @@ Partial Class MidtermSelect
         ' PictureBox1
         ' 
         PictureBox1.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        PictureBox1.Enabled = False
         PictureBox1.Image = My.Resources.Resources.code
         PictureBox1.Location = New Point(391, 158)
         PictureBox1.Name = "PictureBox1"
@@ -93,7 +91,6 @@ Partial Class MidtermSelect
         ' PictureBox2
         ' 
         PictureBox2.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        PictureBox2.Enabled = False
         PictureBox2.Image = My.Resources.Resources.code
         PictureBox2.Location = New Point(685, 158)
         PictureBox2.Name = "PictureBox2"
@@ -104,7 +101,6 @@ Partial Class MidtermSelect
         ' PictureBox3
         ' 
         PictureBox3.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        PictureBox3.Enabled = False
         PictureBox3.Image = My.Resources.Resources.code
         PictureBox3.Location = New Point(972, 158)
         PictureBox3.Name = "PictureBox3"
@@ -115,7 +111,6 @@ Partial Class MidtermSelect
         ' PictureBox4
         ' 
         PictureBox4.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        PictureBox4.Enabled = False
         PictureBox4.Image = My.Resources.Resources.code
         PictureBox4.Location = New Point(94, 347)
         PictureBox4.Name = "PictureBox4"
@@ -126,7 +121,6 @@ Partial Class MidtermSelect
         ' PictureBox5
         ' 
         PictureBox5.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        PictureBox5.Enabled = False
         PictureBox5.Image = My.Resources.Resources.code
         PictureBox5.Location = New Point(391, 347)
         PictureBox5.Name = "PictureBox5"
@@ -137,7 +131,6 @@ Partial Class MidtermSelect
         ' PictureBox6
         ' 
         PictureBox6.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        PictureBox6.Enabled = False
         PictureBox6.Image = My.Resources.Resources.code
         PictureBox6.Location = New Point(685, 347)
         PictureBox6.Name = "PictureBox6"
@@ -148,7 +141,6 @@ Partial Class MidtermSelect
         ' PictureBox7
         ' 
         PictureBox7.BackColor = Color.FromArgb(CByte(26), CByte(35), CByte(50))
-        PictureBox7.Enabled = False
         PictureBox7.Image = My.Resources.Resources.code
         PictureBox7.Location = New Point(972, 347)
         PictureBox7.Name = "PictureBox7"

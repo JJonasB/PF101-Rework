@@ -79,6 +79,7 @@ Partial Class Form1
         AutoSize = True
         ClientSize = New Size(1273, 673)
         Controls.Add(MainDisplay)
+        FormBorderStyle = FormBorderStyle.FixedSingle
         MaximizeBox = False
         MinimizeBox = False
         Name = "Form1"

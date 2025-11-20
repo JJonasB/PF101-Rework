@@ -1,170 +1,165 @@
 ﻿Public Class CannibalsAndMissionaries
 
     ' === THEME COLORS ===
-    Private Shared ReadOnly THEME_SUCCESS As Color = Color.FromArgb(144, 238, 144)
-    Private Shared ReadOnly THEME_ERROR As Color = Color.FromArgb(220, 80, 80)
-    Private Shared ReadOnly THEME_GOLD As Color = Color.FromArgb(255, 215, 0)
-    Private Shared ReadOnly THEME_INFO As Color = Color.FromArgb(255, 215, 180)
+    Private Shared ReadOnly ThemeSuccess As Color = Color.FromArgb(144, 238, 144)
+    Private Shared ReadOnly ThemeError As Color = Color.FromArgb(220, 80, 80)
+    Private Shared ReadOnly ThemeGold As Color = Color.FromArgb(255, 215, 0)
+    Private Shared ReadOnly ThemeInfo As Color = Color.FromArgb(255, 215, 180)
+
     ' === GAME STATE ===
-    Private leftMissionaries, leftCannibals, rightMissionaries, rightCannibals, moveCount As Integer
-    Private boatOnLeftSide, gameWon, gameLost As Boolean
-    Private boatPassenger1Type, boatPassenger2Type As String
-    Private currentLevel As Integer = 1
+    Private LeftMissionaries As Integer
+    Private LeftCannibals As Integer
+    Private RightMissionaries As Integer
+    Private RightCannibals As Integer
+    Private MoveCount As Integer
+    Private BoatOnLeftSide As Boolean
+    Private GameWon As Boolean
+    Private GameLost As Boolean
+    Private BoatPassenger1Type As String
+    Private BoatPassenger2Type As String
+    Private CurrentLevel As Integer = 1
+
     ' === LEVEL 2 TIMER ===
-    Private WithEvents gameTimer As Timer
-    Private timeRemaining As Integer
-    Private Const LEVEL2_TIME_LIMIT As Integer = 180 ' 3 minutes
-    ' === UI SPRITES ===
-    Private leftMissionarySprites, leftCannibalSprites As List(Of PictureBox)
-    Private rightMissionarySprites, rightCannibalSprites As List(Of PictureBox)
+    Private WithEvents GameTimer As Timer
+    Private TimeRemaining As Integer
+    Private Const Level2TimeLimit As Integer = 180 ' 3 minutes
+
+
     ' INITIALIZATION
+
     Private Sub CannibalsAndMissionaries_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        InitializeSpriteLists()
-        SetupEventHandlers()
         InitializeTimer()
         ResetGame()
     End Sub
-    Private Sub InitializeSpriteLists()
-        leftMissionarySprites = New List(Of PictureBox) From {LeftMissionary1, LeftMissionary2, LeftMissionary3}
-        leftCannibalSprites = New List(Of PictureBox) From {LeftCannibal1, LeftCannibal2, LeftCannibal3}
-        rightMissionarySprites = New List(Of PictureBox) From {RightMissionary1, RightMissionary2, RightMissionary3}
-        rightCannibalSprites = New List(Of PictureBox) From {RightCannibal1, RightCannibal2, RightCannibal3}
 
-        For Each pb In rightMissionarySprites
-            pb.Image = My.Resources.Resources.angel_standing
-        Next
-        For i = 0 To 2
-            rightCannibalSprites(i).Image = leftCannibalSprites(i).Image
-        Next
-    End Sub
 
-    Private Sub SetupEventHandlers()
-        For Each pb In leftMissionarySprites
-            AddHandler pb.Click, AddressOf LeftMissionary_Click
-        Next
-        For Each pb In leftCannibalSprites
-            AddHandler pb.Click, AddressOf LeftCannibal_Click
-        Next
-        For Each pb In rightMissionarySprites
-            AddHandler pb.Click, AddressOf RightMissionary_Click
-        Next
-        For Each pb In rightCannibalSprites
-            AddHandler pb.Click, AddressOf RightCannibal_Click
-        Next
-
-        AddHandler BoatMissionary1.Click, AddressOf BoatPassenger_Click
-        AddHandler BoatCannibal1.Click, AddressOf BoatPassenger_Click
-        AddHandler BoatMissionary2.Click, AddressOf BoatPassenger_Click
-        AddHandler BoatCannibal2.Click, AddressOf BoatPassenger_Click
-    End Sub
     Private Sub InitializeTimer()
-        gameTimer = New Timer With {.Interval = 1000}
+        GameTimer = New Timer With {.Interval = 1000}
     End Sub
 
     ' TIMER (LEVEL 2)
-    Private Sub gameTimer_Tick(sender As Object, e As EventArgs) Handles gameTimer.Tick
-        timeRemaining -= 1
+
+    Private Sub GameTimer_Tick(sender As Object, e As EventArgs) Handles GameTimer.Tick
+        TimeRemaining -= 1
         UpdateTimerDisplay()
 
-        If timeRemaining <= 0 Then
-            gameTimer.Stop()
-            GameOver("Time's up! You ran out of time.")
-        ElseIf timeRemaining <= 30 Then
-            StatusLabel.ForeColor = THEME_ERROR
+        If TimeRemaining <= 0 Then
+            GameTimer.Stop()
+            EndGame("Time's up! You ran out of time.")
+        ElseIf TimeRemaining <= 30 Then
+            StatusLabel.ForeColor = ThemeError
         End If
     End Sub
 
     Private Sub UpdateTimerDisplay()
-        Dim minutes As Integer = timeRemaining \ 60
-        Dim seconds As Integer = timeRemaining Mod 60
-        TitleLabel.Text = $"Level {currentLevel}: {If(currentLevel = 1, "First Crossing", "Timed Challenge")} - Time: {minutes:D2}:{seconds:D2}"
+        Dim minutes As Integer = TimeRemaining \ 60
+        Dim seconds As Integer = TimeRemaining Mod 60
+        Dim levelName As String = If(CurrentLevel = 1, "First Crossing", "Timed Challenge")
+        TitleLabel.Text = $"Level {CurrentLevel}: {levelName} - Time: {minutes:D2}:{seconds:D2}"
     End Sub
 
-    ' ============================================================
     ' CLICK HANDLERS
-    ' ============================================================
 
-    Private Sub LeftMissionary_Click(sender As Object, e As EventArgs)
-        If Not CanInteract() OrElse Not boatOnLeftSide OrElse leftMissionaries <= 0 Then Return
+    Private Sub LeftMissionary_Click(sender As Object, e As EventArgs) Handles LeftMissionary3.Click, LeftMissionary2.Click, LeftMissionary1.Click
+        If Not CanInteract() OrElse Not BoatOnLeftSide OrElse LeftMissionaries <= 0 Then Return
         BoardCharacter("missionary")
     End Sub
 
-    Private Sub LeftCannibal_Click(sender As Object, e As EventArgs)
-        If Not CanInteract() OrElse Not boatOnLeftSide OrElse leftCannibals <= 0 Then Return
+    Private Sub LeftCannibal_Click(sender As Object, e As EventArgs) Handles LeftCannibal3.Click, LeftCannibal2.Click, LeftCannibal1.Click
+        If Not CanInteract() OrElse Not BoatOnLeftSide OrElse LeftCannibals <= 0 Then Return
         BoardCharacter("cannibal")
     End Sub
 
-    Private Sub RightMissionary_Click(sender As Object, e As EventArgs)
-        If Not CanInteract() OrElse boatOnLeftSide OrElse rightMissionaries <= 0 Then Return
+    Private Sub RightMissionary_Click(sender As Object, e As EventArgs) Handles RightMissionary1.Click, RightMissionary2.Click, RightMissionary3.Click
+        If Not CanInteract() OrElse BoatOnLeftSide OrElse RightMissionaries <= 0 Then Return
         BoardCharacter("missionary")
     End Sub
 
-    Private Sub RightCannibal_Click(sender As Object, e As EventArgs)
-        If Not CanInteract() OrElse boatOnLeftSide OrElse rightCannibals <= 0 Then Return
+    Private Sub RightCannibal_Click(sender As Object, e As EventArgs) Handles RightCannibal3.Click, RightCannibal2.Click, RightCannibal1.Click
+        If Not CanInteract() OrElse BoatOnLeftSide OrElse RightCannibals <= 0 Then Return
         BoardCharacter("cannibal")
     End Sub
 
-    Private Sub BoatPassenger_Click(sender As Object, e As EventArgs)
+    Private Sub BoatPassenger_Click(sender As Object, e As EventArgs) Handles BoatMissionary1.Click, BoatCannibal1.Click, BoatMissionary2.Click, BoatCannibal2.Click
         If Not CanInteract() Then Return
         UnboardCharacter(DirectCast(sender, PictureBox))
     End Sub
 
     Private Function CanInteract() As Boolean
-        Return Not gameWon AndAlso Not gameLost
+        Return Not GameWon AndAlso Not GameLost
     End Function
 
-    ' ============================================================
     ' BOARDING LOGIC
-    ' ============================================================
 
     Private Sub BoardCharacter(characterType As String)
-        If boatPassenger1Type <> "" AndAlso boatPassenger2Type <> "" Then
+        If BoatPassenger1Type <> String.Empty AndAlso BoatPassenger2Type <> String.Empty Then
             MessageBox.Show("The boat is full! Maximum 2 passengers.", "Boat Full", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Return
         End If
 
         Dim targetSlot As PictureBox
-        Dim img As Image = If(characterType = "missionary", My.Resources.Resources.angel_standing,
-       If(boatOnLeftSide, LeftCannibal1.Image, RightCannibal1.Image))
+        Dim characterImage As Image = GetCharacterImage(characterType)
 
-        If boatPassenger1Type = "" Then
-            targetSlot = If(boatOnLeftSide, BoatMissionary1, BoatMissionary2)
-            boatPassenger1Type = characterType
+        ' Assign to first available slot
+        If BoatPassenger1Type = String.Empty Then
+            targetSlot = If(BoatOnLeftSide, BoatMissionary1, BoatMissionary2)
+            BoatPassenger1Type = characterType
         Else
-            targetSlot = If(boatOnLeftSide, BoatCannibal1, BoatCannibal2)
-            boatPassenger2Type = characterType
+            targetSlot = If(BoatOnLeftSide, BoatCannibal1, BoatCannibal2)
+            BoatPassenger2Type = characterType
         End If
 
         UpdateCharacterCount(characterType, -1)
-        targetSlot.Image = img
+        targetSlot.Image = characterImage
         targetSlot.Visible = True
         UpdateCharacterDisplay()
     End Sub
 
-    Private Sub UpdateCharacterCount(characterType As String, delta As Integer)
-        If boatOnLeftSide Then
-            If characterType = "missionary" Then leftMissionaries += delta Else leftCannibals += delta
+    Private Function GetCharacterImage(characterType As String) As Image
+        If characterType = "missionary" Then
+            Return My.Resources.Resources.angel_standing
         Else
-            If characterType = "missionary" Then rightMissionaries += delta Else rightCannibals += delta
+            Return If(BoatOnLeftSide, LeftCannibal1.Image, RightCannibal1.Image)
+        End If
+    End Function
+
+    Private Sub UpdateCharacterCount(characterType As String, delta As Integer)
+        If BoatOnLeftSide Then
+            If characterType = "missionary" Then
+                LeftMissionaries += delta
+            Else
+                LeftCannibals += delta
+            End If
+        Else
+            If characterType = "missionary" Then
+                RightMissionaries += delta
+            Else
+                RightCannibals += delta
+            End If
         End If
     End Sub
 
-    ' ============================================================
     ' UNBOARDING LOGIC
-    ' ============================================================
 
     Private Sub UnboardCharacter(passengerSlot As PictureBox)
-        Dim isSlot1 As Boolean = (boatOnLeftSide AndAlso passengerSlot Is BoatMissionary1) OrElse
-   (Not boatOnLeftSide AndAlso passengerSlot Is BoatMissionary2)
-        Dim characterType As String = If(isSlot1, boatPassenger1Type, boatPassenger2Type)
+        Dim isSlot1 As Boolean = (BoatOnLeftSide AndAlso passengerSlot Is BoatMissionary1) OrElse
+                                  (Not BoatOnLeftSide AndAlso passengerSlot Is BoatMissionary2)
+        Dim characterType As String = If(isSlot1, BoatPassenger1Type, BoatPassenger2Type)
 
-        If characterType = "" Then Return
+        If characterType = String.Empty Then Return
 
-        If isSlot1 Then boatPassenger1Type = "" Else boatPassenger2Type = ""
+        ' Clear passenger slot
+        If isSlot1 Then
+            BoatPassenger1Type = String.Empty
+        Else
+            BoatPassenger2Type = String.Empty
+        End If
+
         UpdateCharacterCount(characterType, 1)
 
-        If Not IsValid() Then
-            GameOver("The missionaries have been outnumbered by the cannibals.")
+        ' Validate state
+        If Not IsValidState() Then
+            EndGame("The missionaries have been outnumbered by the cannibals.")
             Return
         End If
 
@@ -173,41 +168,56 @@
         UpdateCharacterDisplay()
         CheckWinCondition()
 
-        If Not gameWon AndAlso Not gameLost Then
+        If Not GameWon AndAlso Not GameLost Then
             StatusLabel.Text = "Status: Playing"
-            StatusLabel.ForeColor = THEME_SUCCESS
+            StatusLabel.ForeColor = ThemeSuccess
         End If
     End Sub
 
-    ' ============================================================
     ' RIVER CROSSING
-    ' ============================================================
-
     Private Sub CrossRiverBtn_Click(sender As Object, e As EventArgs) Handles CrossRiverBtn.Click
         If Not CanInteract() Then Return
 
-        If boatPassenger1Type = "" AndAlso boatPassenger2Type = "" Then
+        If BoatPassenger1Type = String.Empty AndAlso BoatPassenger2Type = String.Empty Then
             MessageBox.Show("The boat needs at least 1 passenger!", "Empty Boat", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Return
         End If
 
-        If Not IsValid() Then
+        If Not IsValidState() Then
             StatusLabel.Text = "Can't leave! Missionaries would be outnumbered!"
-            StatusLabel.ForeColor = THEME_ERROR
+            StatusLabel.ForeColor = ThemeError
             MessageBox.Show("You cannot cross now! It would leave missionaries outnumbered on this shore.", "Invalid Move", MessageBoxButtons.OK, MessageBoxIcon.Error)
             Return
         End If
 
-        moveCount += 1
-        MovesLabel.Text = $"Moves: {moveCount}"
-        CrossRiver()
+        MoveCount += 1
+        MovesLabel.Text = $"Moves: {MoveCount}"
+        PerformCrossing()
     End Sub
 
-    Private Sub CrossRiver()
-        Dim p1Img As Image = If(boatOnLeftSide, BoatMissionary1.Image, BoatMissionary2.Image)
-        Dim p2Img As Image = If(boatOnLeftSide, BoatCannibal1.Image, BoatCannibal2.Image)
+    Private Sub PerformCrossing()
+        Dim passenger1Image As Image = If(BoatOnLeftSide, BoatMissionary1.Image, BoatMissionary2.Image)
+        Dim passenger2Image As Image = If(BoatOnLeftSide, BoatCannibal1.Image, BoatCannibal2.Image)
 
-        If boatOnLeftSide Then
+        ' Hide current boat
+        HideBoatAtCurrentSide()
+
+        ' Switch sides
+        BoatOnLeftSide = Not BoatOnLeftSide
+
+        ' Show boat at new side
+        ShowBoatAtNewSide(passenger1Image, passenger2Image)
+
+        UpdateCharacterDisplay()
+
+        If Not GameWon AndAlso Not GameLost Then
+            StatusLabel.Text = "Click passengers to disembark"
+            StatusLabel.ForeColor = ThemeInfo
+        End If
+    End Sub
+
+    Private Sub HideBoatAtCurrentSide()
+        If BoatOnLeftSide Then
             BoatLeft.Visible = False
             BoatMissionary1.Visible = False
             BoatCannibal1.Visible = False
@@ -216,177 +226,209 @@
             BoatMissionary2.Visible = False
             BoatCannibal2.Visible = False
         End If
+    End Sub
 
-        boatOnLeftSide = Not boatOnLeftSide
-
-        If boatOnLeftSide Then
+    Private Sub ShowBoatAtNewSide(passenger1Image As Image, passenger2Image As Image)
+        If BoatOnLeftSide Then
             BoatLeft.Visible = True
-            BoatMissionary1.Image = p1Img
-            BoatCannibal1.Image = p2Img
-            BoatMissionary1.Visible = (p1Img IsNot Nothing)
-            BoatCannibal1.Visible = (p2Img IsNot Nothing)
+            BoatMissionary1.Image = passenger1Image
+            BoatCannibal1.Image = passenger2Image
+            BoatMissionary1.Visible = (passenger1Image IsNot Nothing)
+            BoatCannibal1.Visible = (passenger2Image IsNot Nothing)
         Else
             BoatRight.Visible = True
-            BoatMissionary2.Image = p1Img
-            BoatCannibal2.Image = p2Img
-            BoatMissionary2.Visible = (p1Img IsNot Nothing)
-            BoatCannibal2.Visible = (p2Img IsNot Nothing)
-        End If
-
-        UpdateCharacterDisplay()
-
-        If Not gameWon AndAlso Not gameLost Then
-            StatusLabel.Text = "Click passengers to disembark"
-            StatusLabel.ForeColor = THEME_INFO
+            BoatMissionary2.Image = passenger1Image
+            BoatCannibal2.Image = passenger2Image
+            BoatMissionary2.Visible = (passenger1Image IsNot Nothing)
+            BoatCannibal2.Visible = (passenger2Image IsNot Nothing)
         End If
     End Sub
 
-    ' ============================================================
     ' VALIDATION
-    ' ============================================================
 
-    Private Function IsValid() As Boolean
-        Dim totLM As Integer = leftMissionaries + CountBoatPassengers("missionary", True)
-        Dim totLC As Integer = leftCannibals + CountBoatPassengers("cannibal", True)
-        Dim totRM As Integer = rightMissionaries + CountBoatPassengers("missionary", False)
-        Dim totRC As Integer = rightCannibals + CountBoatPassengers("cannibal", False)
+    Private Function IsValidState() As Boolean
+        Dim totalLeftMissionaries As Integer = LeftMissionaries + CountBoatPassengers("missionary", True)
+        Dim totalLeftCannibals As Integer = LeftCannibals + CountBoatPassengers("cannibal", True)
+        Dim totalRightMissionaries As Integer = RightMissionaries + CountBoatPassengers("missionary", False)
+        Dim totalRightCannibals As Integer = RightCannibals + CountBoatPassengers("cannibal", False)
 
-        Dim leftSafe As Boolean = (totLM = 0) OrElse (totLM >= totLC)
-        Dim rightSafe As Boolean = (totRM = 0) OrElse (totRM >= totRC)
+        Dim isLeftSafe As Boolean = (totalLeftMissionaries = 0) OrElse (totalLeftMissionaries >= totalLeftCannibals)
+        Dim isRightSafe As Boolean = (totalRightMissionaries = 0) OrElse (totalRightMissionaries >= totalRightCannibals)
 
-        Return leftSafe AndAlso rightSafe
+        Return isLeftSafe AndAlso isRightSafe
     End Function
 
-    Private Function CountBoatPassengers(type As String, onLeftSide As Boolean) As Integer
-        If boatOnLeftSide <> onLeftSide Then Return 0
+    Private Function CountBoatPassengers(passengerType As String, onLeftSide As Boolean) As Integer
+        If BoatOnLeftSide <> onLeftSide Then Return 0
 
         Dim count As Integer = 0
-        If boatPassenger1Type = type Then count += 1
-        If boatPassenger2Type = type Then count += 1
+        If BoatPassenger1Type = passengerType Then count += 1
+        If BoatPassenger2Type = passengerType Then count += 1
         Return count
     End Function
 
-    ' ============================================================
     ' WIN/LOSE CONDITIONS
-    ' ============================================================
 
     Private Sub CheckWinCondition()
-        Dim totRM As Integer = rightMissionaries + CountBoatPassengers("missionary", False)
-        Dim totRC As Integer = rightCannibals + CountBoatPassengers("cannibal", False)
+        Dim totalRightMissionaries As Integer = RightMissionaries + CountBoatPassengers("missionary", False)
+        Dim totalRightCannibals As Integer = RightCannibals + CountBoatPassengers("cannibal", False)
 
-        If totRM = 3 AndAlso totRC = 3 AndAlso Not gameWon Then
-            gameWon = True
-            If currentLevel = 2 Then gameTimer.Stop()
+        If totalRightMissionaries = 3 AndAlso totalRightCannibals = 3 AndAlso Not GameWon Then
+            GameWon = True
+            If CurrentLevel = 2 Then GameTimer.Stop()
 
-            StatusLabel.Text = $"🎉 YOU WON! ({moveCount} moves)"
-            StatusLabel.ForeColor = THEME_GOLD
+            StatusLabel.Text = $"🎉 YOU WON! ({MoveCount} moves)"
+            StatusLabel.ForeColor = ThemeGold
 
-            If currentLevel = 1 Then
-                Dim result = MessageBox.Show($"Congratulations! You solved Level 1 in {moveCount} moves!{vbCrLf}{vbCrLf}Ready for Level 2 with a time limit?",
-               "Victory!", MessageBoxButtons.YesNo, MessageBoxIcon.Information)
-                If result = DialogResult.Yes Then StartLevel2()
+            If CurrentLevel = 1 Then
+                ShowLevel1Victory()
             Else
-                Dim timeUsed As Integer = LEVEL2_TIME_LIMIT - timeRemaining
-                Dim mins As Integer = timeUsed \ 60
-                Dim secs As Integer = timeUsed Mod 60
-                MessageBox.Show($"Congratulations! You completed Level 2 in {moveCount} moves!{vbCrLf}Time: {mins}:{secs:D2}",
-                   "Level 2 Complete!", MessageBoxButtons.OK, MessageBoxIcon.Information)
+                ShowLevel2Victory()
             End If
         End If
     End Sub
 
-    Private Sub GameOver(message As String)
-        gameLost = True
-        If currentLevel = 2 Then gameTimer.Stop()
+    Private Sub ShowLevel1Victory()
+        Dim result As DialogResult = MessageBox.Show(
+            $"Congratulations! You solved Level 1 in {MoveCount} moves!{vbCrLf}{vbCrLf}Ready for Level 2 with a time limit?",
+            "Victory!",
+            MessageBoxButtons.YesNo,
+            MessageBoxIcon.Information)
 
-        StatusLabel.Text = "💀 GAME OVER!"
-        StatusLabel.ForeColor = THEME_ERROR
-        UpdateCharacterDisplay()
-        MessageBox.Show($"Game Over! {message}{vbCrLf}{vbCrLf}Click Reset to try again.", "You Lost!", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        If result = DialogResult.Yes Then
+            StartLevel2()
+        End If
     End Sub
 
-    ' ============================================================
-    ' LEVEL MANAGEMENT
-    ' ============================================================
+    Private Sub ShowLevel2Victory()
+        Dim timeUsed As Integer = Level2TimeLimit - TimeRemaining
+        Dim minutes As Integer = timeUsed \ 60
+        Dim seconds As Integer = timeUsed Mod 60
 
+        MessageBox.Show(
+            $"Congratulations! You completed Level 2 in {MoveCount} moves!{vbCrLf}Time: {minutes}:{seconds:D2}",
+            "Level 2 Complete!",
+            MessageBoxButtons.OK,
+            MessageBoxIcon.Information)
+    End Sub
+
+    Private Sub EndGame(message As String)
+        GameLost = True
+        If CurrentLevel = 2 Then GameTimer.Stop()
+
+        StatusLabel.Text = "💀 GAME OVER!"
+        StatusLabel.ForeColor = ThemeError
+        UpdateCharacterDisplay()
+
+        MessageBox.Show(
+            $"Game Over! {message}{vbCrLf}{vbCrLf}Click Reset to try again.",
+            "You Lost!",
+            MessageBoxButtons.OK,
+            MessageBoxIcon.Error)
+    End Sub
+
+    ' LEVEL MANAGEMENT
     Private Sub StartLevel2()
-        currentLevel = 2
-        timeRemaining = LEVEL2_TIME_LIMIT
+        CurrentLevel = 2
+        TimeRemaining = Level2TimeLimit
         ResetGameState()
-        gameTimer.Start()
+        GameTimer.Start()
         UpdateTimerDisplay()
         InstructionsLabel.Text = "LEVEL 2: Complete the puzzle before time runs out! Same rules apply."
     End Sub
 
-    ' ============================================================
     ' RESET
-    ' ============================================================
 
-    Private Sub ResetBtn_Click(s As Object, e As EventArgs) Handles ResetBtn.Click
-        If MessageBox.Show("Reset game?", "Reset", MessageBoxButtons.YesNo, MessageBoxIcon.Question) = DialogResult.Yes Then
-            If currentLevel = 2 Then
-                Dim result = MessageBox.Show("Return to Level 1?", "Reset Level", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question)
-                If result = DialogResult.Yes Then
-                    currentLevel = 1
-                    gameTimer.Stop()
-                ElseIf result = DialogResult.Cancel Then
-                    Return
-                End If
+    Private Sub ResetBtn_Click(sender As Object, e As EventArgs) Handles ResetBtn.Click
+        Dim resetResult As DialogResult = MessageBox.Show(
+            "Reset game?",
+            "Reset",
+            MessageBoxButtons.YesNo,
+            MessageBoxIcon.Question)
+
+        If resetResult <> DialogResult.Yes Then Return
+
+        If CurrentLevel = 2 Then
+            Dim levelResult As DialogResult = MessageBox.Show(
+                "Return to Level 1?",
+                "Reset Level",
+                MessageBoxButtons.YesNoCancel,
+                MessageBoxIcon.Question)
+
+            If levelResult = DialogResult.Yes Then
+                CurrentLevel = 1
+                GameTimer.Stop()
+            ElseIf levelResult = DialogResult.Cancel Then
+                Return
             End If
-            ResetGame()
         End If
+
+        ResetGame()
     End Sub
 
     Private Sub ResetGame()
         ResetGameState()
 
-        If currentLevel = 1 Then
+        If CurrentLevel = 1 Then
             TitleLabel.Text = "Level 1: First Crossing"
             InstructionsLabel.Text = "Click characters to board the boat (max 2), then click GO. Don't let cannibals outnumber missionaries!"
         Else
-            timeRemaining = LEVEL2_TIME_LIMIT
-            gameTimer.Start()
+            TimeRemaining = Level2TimeLimit
+            GameTimer.Start()
             UpdateTimerDisplay()
         End If
     End Sub
 
     Private Sub ResetGameState()
-        leftMissionaries = 3
-        leftCannibals = 3
-        rightMissionaries = 0
-        rightCannibals = 0
-        boatOnLeftSide = True
-        moveCount = 0
-        gameWon = False
-        gameLost = False
-        boatPassenger1Type = ""
-        boatPassenger2Type = ""
+        ' Reset counters
+        LeftMissionaries = 3
+        LeftCannibals = 3
+        RightMissionaries = 0
+        RightCannibals = 0
+        MoveCount = 0
 
+        ' Reset flags
+        BoatOnLeftSide = True
+        GameWon = False
+        GameLost = False
+        BoatPassenger1Type = String.Empty
+        BoatPassenger2Type = String.Empty
+
+        ' Clear boat passengers
         For Each slot In {BoatMissionary1, BoatCannibal1, BoatMissionary2, BoatCannibal2}
             slot.Visible = False
             slot.Image = Nothing
         Next
 
+        ' Position boat on left
         BoatLeft.Visible = True
         BoatRight.Visible = False
 
+        ' Update UI
         UpdateCharacterDisplay()
         MovesLabel.Text = "Moves: 0"
         StatusLabel.Text = "Status: Playing"
-        StatusLabel.ForeColor = THEME_SUCCESS
+        StatusLabel.ForeColor = ThemeSuccess
     End Sub
 
-    ' ============================================================
     ' UI UPDATES
-    ' ============================================================
 
     Private Sub UpdateCharacterDisplay()
-        For i = 0 To 2
-            leftMissionarySprites(i).Visible = (i < leftMissionaries)
-            leftCannibalSprites(i).Visible = (i < leftCannibals)
-            rightMissionarySprites(i).Visible = (i < rightMissionaries)
-            rightCannibalSprites(i).Visible = (i < rightCannibals)
-        Next
+        LeftMissionary1.Visible = (LeftMissionaries >= 1)
+        LeftMissionary2.Visible = (LeftMissionaries >= 2)
+        LeftMissionary3.Visible = (LeftMissionaries >= 3)
+
+        LeftCannibal1.Visible = (LeftCannibals >= 1)
+        LeftCannibal2.Visible = (LeftCannibals >= 2)
+        LeftCannibal3.Visible = (LeftCannibals >= 3)
+
+        RightMissionary1.Visible = (RightMissionaries >= 1)
+        RightMissionary2.Visible = (RightMissionaries >= 2)
+        RightMissionary3.Visible = (RightMissionaries >= 3)
+
+        RightCannibal1.Visible = (RightCannibals >= 1)
+        RightCannibal2.Visible = (RightCannibals >= 2)
+        RightCannibal3.Visible = (RightCannibals >= 3)
     End Sub
 
 End Class

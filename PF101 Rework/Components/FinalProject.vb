@@ -198,7 +198,7 @@ Public Class FinalProject
                 Try
                     dbConnect()
 
-                    Dim sql As String = "DELETE FROM tasks WHERE task_id = ?"
+                    Dim sql As String = My.Settings.queryDelete
                     Dim cmd As OdbcCommand = New OdbcCommand(sql, conn)
                     cmd.Parameters.AddWithValue("@task_id", Val(dgvTask.Tag))
 

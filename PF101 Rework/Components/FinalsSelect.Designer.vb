@@ -24,22 +24,14 @@ Partial Class FinalsSelect
     Private Sub InitializeComponent()
         PictureBox10 = New PictureBox()
         PictureBox11 = New PictureBox()
-        PictureBox13 = New PictureBox()
         PictureBox14 = New PictureBox()
-        PictureBox16 = New PictureBox()
         Label4 = New Label()
         Label3 = New Label()
         Label5 = New Label()
-        Label6 = New Label()
         Label7 = New Label()
-        Label8 = New Label()
         Label9 = New Label()
-        Label11 = New Label()
         Label13 = New Label()
-        Label15 = New Label()
         BackgroundPanel = New Panel()
-        Week16Btn = New Button()
-        Week13Btn = New Button()
         Week14_15Btn = New Button()
         Week11_12Btn = New Button()
         Week10Btn = New Button()
@@ -47,9 +39,7 @@ Partial Class FinalsSelect
         FinalsLbl = New Label()
         CType(PictureBox10, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox11, ComponentModel.ISupportInitialize).BeginInit()
-        CType(PictureBox13, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox14, ComponentModel.ISupportInitialize).BeginInit()
-        CType(PictureBox16, ComponentModel.ISupportInitialize).BeginInit()
         BackgroundPanel.SuspendLayout()
         SuspendLayout()
         ' 
@@ -75,17 +65,6 @@ Partial Class FinalsSelect
         PictureBox11.TabIndex = 3
         PictureBox11.TabStop = False
         ' 
-        ' PictureBox13
-        ' 
-        PictureBox13.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        PictureBox13.Enabled = False
-        PictureBox13.Image = My.Resources.Resources.code
-        PictureBox13.Location = New Point(94, 347)
-        PictureBox13.Name = "PictureBox13"
-        PictureBox13.Size = New Size(34, 37)
-        PictureBox13.TabIndex = 3
-        PictureBox13.TabStop = False
-        ' 
         ' PictureBox14
         ' 
         PictureBox14.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
@@ -96,17 +75,6 @@ Partial Class FinalsSelect
         PictureBox14.Size = New Size(34, 37)
         PictureBox14.TabIndex = 3
         PictureBox14.TabStop = False
-        ' 
-        ' PictureBox16
-        ' 
-        PictureBox16.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        PictureBox16.Enabled = False
-        PictureBox16.Image = My.Resources.Resources.code
-        PictureBox16.Location = New Point(936, 347)
-        PictureBox16.Name = "PictureBox16"
-        PictureBox16.Size = New Size(34, 37)
-        PictureBox16.TabIndex = 3
-        PictureBox16.TabStop = False
         ' 
         ' Label4
         ' 
@@ -124,11 +92,11 @@ Partial Class FinalsSelect
         ' 
         Label3.AutoSize = True
         Label3.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Label3.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label3.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label3.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label3.Location = New Point(309, 203)
         Label3.Name = "Label3"
-        Label3.Size = New Size(93, 28)
+        Label3.Size = New Size(94, 28)
         Label3.TabIndex = 4
         Label3.Text = "Week 10"
         ' 
@@ -136,25 +104,13 @@ Partial Class FinalsSelect
         ' 
         Label5.AutoSize = True
         Label5.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Label5.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label5.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label5.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label5.Location = New Point(717, 203)
         Label5.Name = "Label5"
-        Label5.Size = New Size(133, 28)
+        Label5.Size = New Size(138, 28)
         Label5.TabIndex = 4
         Label5.Text = "Week 11 - 12"
-        ' 
-        ' Label6
-        ' 
-        Label6.AutoSize = True
-        Label6.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Label6.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label6.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
-        Label6.Location = New Point(94, 397)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(93, 28)
-        Label6.TabIndex = 4
-        Label6.Text = "Week 13"
         ' 
         ' Label7
         ' 
@@ -168,18 +124,6 @@ Partial Class FinalsSelect
         Label7.TabIndex = 4
         Label7.Text = "Advanced OOP Concepts" & vbCrLf & "Abstract Classes, Debugging"
         ' 
-        ' Label8
-        ' 
-        Label8.AutoSize = True
-        Label8.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Label8.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
-        Label8.Location = New Point(94, 425)
-        Label8.MaximumSize = New Size(247, 0)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(151, 20)
-        Label8.TabIndex = 4
-        Label8.Text = "Database Connection"
-        ' 
         ' Label9
         ' 
         Label9.AutoSize = True
@@ -188,21 +132,9 @@ Partial Class FinalsSelect
         Label9.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         Label9.Location = New Point(510, 401)
         Label9.Name = "Label9"
-        Label9.Size = New Size(133, 28)
+        Label9.Size = New Size(138, 28)
         Label9.TabIndex = 4
-        Label9.Text = "Week 14 - 15"
-        ' 
-        ' Label11
-        ' 
-        Label11.AutoSize = True
-        Label11.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Label11.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label11.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
-        Label11.Location = New Point(927, 397)
-        Label11.Name = "Label11"
-        Label11.Size = New Size(93, 28)
-        Label11.TabIndex = 4
-        Label11.Text = "Week 16"
+        Label9.Text = "Week 13 - 16"
         ' 
         ' Label13
         ' 
@@ -212,42 +144,22 @@ Partial Class FinalsSelect
         Label13.Location = New Point(510, 429)
         Label13.MaximumSize = New Size(247, 0)
         Label13.Name = "Label13"
-        Label13.Size = New Size(169, 40)
+        Label13.Size = New Size(101, 20)
         Label13.TabIndex = 4
-        Label13.Text = "Developing Data Driven" & vbCrLf & "Application"
-        ' 
-        ' Label15
-        ' 
-        Label15.AutoSize = True
-        Label15.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Label15.ForeColor = Color.FromArgb(CByte(189), CByte(195), CByte(199))
-        Label15.Location = New Point(927, 425)
-        Label15.MaximumSize = New Size(247, 0)
-        Label15.Name = "Label15"
-        Label15.Size = New Size(90, 20)
-        Label15.TabIndex = 4
-        Label15.Text = "Final Project"
+        Label13.Text = "Crud Program"
         ' 
         ' BackgroundPanel
         ' 
         BackgroundPanel.BackColor = Color.FromArgb(CByte(32), CByte(35), CByte(42))
-        BackgroundPanel.Controls.Add(Label15)
         BackgroundPanel.Controls.Add(Label4)
         BackgroundPanel.Controls.Add(Label13)
         BackgroundPanel.Controls.Add(Label7)
-        BackgroundPanel.Controls.Add(Label8)
-        BackgroundPanel.Controls.Add(Label6)
-        BackgroundPanel.Controls.Add(Label11)
         BackgroundPanel.Controls.Add(Label3)
         BackgroundPanel.Controls.Add(Label9)
         BackgroundPanel.Controls.Add(Label5)
-        BackgroundPanel.Controls.Add(PictureBox16)
         BackgroundPanel.Controls.Add(PictureBox14)
-        BackgroundPanel.Controls.Add(PictureBox13)
         BackgroundPanel.Controls.Add(PictureBox11)
         BackgroundPanel.Controls.Add(PictureBox10)
-        BackgroundPanel.Controls.Add(Week16Btn)
-        BackgroundPanel.Controls.Add(Week13Btn)
         BackgroundPanel.Controls.Add(Week14_15Btn)
         BackgroundPanel.Controls.Add(Week11_12Btn)
         BackgroundPanel.Controls.Add(Week10Btn)
@@ -258,34 +170,6 @@ Partial Class FinalsSelect
         BackgroundPanel.Name = "BackgroundPanel"
         BackgroundPanel.Size = New Size(1262, 564)
         BackgroundPanel.TabIndex = 0
-        ' 
-        ' Week16Btn
-        ' 
-        Week16Btn.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Week16Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
-        Week16Btn.FlatAppearance.BorderSize = 2
-        Week16Btn.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
-        Week16Btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
-        Week16Btn.FlatStyle = FlatStyle.Flat
-        Week16Btn.Location = New Point(918, 331)
-        Week16Btn.Name = "Week16Btn"
-        Week16Btn.Size = New Size(262, 158)
-        Week16Btn.TabIndex = 2
-        Week16Btn.UseVisualStyleBackColor = False
-        ' 
-        ' Week13Btn
-        ' 
-        Week13Btn.BackColor = Color.FromArgb(CByte(45), CByte(52), CByte(54))
-        Week13Btn.FlatAppearance.BorderColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
-        Week13Btn.FlatAppearance.BorderSize = 2
-        Week13Btn.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(41), CByte(128), CByte(185))
-        Week13Btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
-        Week13Btn.FlatStyle = FlatStyle.Flat
-        Week13Btn.Location = New Point(85, 331)
-        Week13Btn.Name = "Week13Btn"
-        Week13Btn.Size = New Size(262, 158)
-        Week13Btn.TabIndex = 2
-        Week13Btn.UseVisualStyleBackColor = False
         ' 
         ' Week14_15Btn
         ' 
@@ -335,9 +219,9 @@ Partial Class FinalsSelect
         FinalsDescLbl.ForeColor = Color.FromArgb(CByte(149), CByte(165), CByte(166))
         FinalsDescLbl.Location = New Point(94, 87)
         FinalsDescLbl.Name = "FinalsDescLbl"
-        FinalsDescLbl.Size = New Size(87, 20)
+        FinalsDescLbl.Size = New Size(95, 20)
         FinalsDescLbl.TabIndex = 1
-        FinalsDescLbl.Text = "Week 9 - 16"
+        FinalsDescLbl.Text = "Week 10 - 16"
         ' 
         ' FinalsLbl
         ' 
@@ -346,7 +230,7 @@ Partial Class FinalsSelect
         FinalsLbl.ForeColor = Color.FromArgb(CByte(52), CByte(152), CByte(219))
         FinalsLbl.Location = New Point(85, 49)
         FinalsLbl.Name = "FinalsLbl"
-        FinalsLbl.Size = New Size(96, 38)
+        FinalsLbl.Size = New Size(92, 38)
         FinalsLbl.TabIndex = 0
         FinalsLbl.Text = "Finals"
         ' 
@@ -360,9 +244,7 @@ Partial Class FinalsSelect
         Size = New Size(1262, 564)
         CType(PictureBox10, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox11, ComponentModel.ISupportInitialize).EndInit()
-        CType(PictureBox13, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox14, ComponentModel.ISupportInitialize).EndInit()
-        CType(PictureBox16, ComponentModel.ISupportInitialize).EndInit()
         BackgroundPanel.ResumeLayout(False)
         BackgroundPanel.PerformLayout()
         ResumeLayout(False)
@@ -371,25 +253,17 @@ Partial Class FinalsSelect
     Friend WithEvents BackgroundPanel As Panel
     Friend WithEvents FinalsDescLbl As Label
     Friend WithEvents FinalsLbl As Label
-    Friend WithEvents Week16Btn As Button
     Friend WithEvents Week14_15Btn As Button
-    Friend WithEvents Week13Btn As Button
     Friend WithEvents Week11_12Btn As Button
     Friend WithEvents Week10Btn As Button
     Friend WithEvents PictureBox10 As PictureBox
     Friend WithEvents PictureBox11 As PictureBox
-    Friend WithEvents PictureBox13 As PictureBox
     Friend WithEvents PictureBox14 As PictureBox
-    Friend WithEvents PictureBox16 As PictureBox
     Friend WithEvents Label4 As Label
     Friend WithEvents Label3 As Label
     Friend WithEvents Label5 As Label
-    Friend WithEvents Label6 As Label
     Friend WithEvents Label7 As Label
-    Friend WithEvents Label8 As Label
     Friend WithEvents Label9 As Label
-    Friend WithEvents Label11 As Label
     Friend WithEvents Label13 As Label
-    Friend WithEvents Label15 As Label
 
 End Class
