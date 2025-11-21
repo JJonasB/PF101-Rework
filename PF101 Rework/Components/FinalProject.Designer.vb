@@ -268,7 +268,7 @@ Partial Class FinalProject
         ' 
         cbStatus.BackColor = Color.White
         cbStatus.FlatStyle = FlatStyle.Flat
-        cbStatus.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
+        cbStatus.ForeColor = Color.Black
         cbStatus.FormattingEnabled = True
         cbStatus.Items.AddRange(New Object() {"Pending", "Done"})
         cbStatus.Location = New Point(15, 488)
@@ -291,7 +291,7 @@ Partial Class FinalProject
         ' 
         cbPriority.BackColor = Color.White
         cbPriority.FlatStyle = FlatStyle.Flat
-        cbPriority.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
+        cbPriority.ForeColor = Color.Black
         cbPriority.FormattingEnabled = True
         cbPriority.Items.AddRange(New Object() {"Low", "Medium", "High"})
         cbPriority.Location = New Point(15, 408)
@@ -354,7 +354,7 @@ Partial Class FinalProject
         ' 
         txtDescription.BackColor = Color.White
         txtDescription.BorderStyle = BorderStyle.FixedSingle
-        txtDescription.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
+        txtDescription.ForeColor = Color.Black
         txtDescription.Location = New Point(15, 229)
         txtDescription.Multiline = True
         txtDescription.Name = "txtDescription"
@@ -365,7 +365,7 @@ Partial Class FinalProject
         ' 
         txtTaskName.BackColor = Color.White
         txtTaskName.BorderStyle = BorderStyle.FixedSingle
-        txtTaskName.ForeColor = Color.FromArgb(CByte(52), CByte(73), CByte(94))
+        txtTaskName.ForeColor = Color.Black
         txtTaskName.Location = New Point(15, 131)
         txtTaskName.Multiline = True
         txtTaskName.Name = "txtTaskName"

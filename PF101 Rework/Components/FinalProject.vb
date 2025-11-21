@@ -1,5 +1,4 @@
 ﻿Imports System.Data.Odbc
-Imports System.Windows.Forms.VisualStyles.VisualStyleElement
 
 Public Class FinalProject
 
@@ -120,6 +119,7 @@ Public Class FinalProject
                     Else
                         MsgBox("Please select an option from all dropdowns.", MsgBoxStyle.Exclamation, "Input Error")
                         obj.Focus()
+                        Return False
                     End If
                 End If
             End If
